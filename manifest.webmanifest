@@ -1,0 +1,15 @@
+{
+  "name": "LolBuildLab",
+  "short_name": "LolBuildLab",
+  "description": "League of Legends のビルドを計算で総当たりし、思いがけない強いビルドを探すツール。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14243d",
+  "theme_color": "#14243d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
