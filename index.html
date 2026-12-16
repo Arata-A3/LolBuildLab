@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LolBuildLab</title>
+  <meta name="description" content="League of Legends のビルドを計算だけで総当たりし、DPS・瞬間火力・実効体力・金銭効率から思いがけない候補を探すツール">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>LolBuildLab</h1>
+      <span class="sub">ビルドを計算で探す</span>
+    </div>
+    <div class="champs" id="champs"></div>
+    <span class="patch" id="patch"></span>
+  </header>
+
+  <main class="layout">
+    <aside class="side" id="side">
+      <section class="panel">
+        <h2>相手</h2>
+        <div class="seg" id="enemyPreset"></div>
+        <div class="enemy-stats" id="enemyStats"></div>
+      </section>
+
+      <section class="panel">
+        <h2>比べる時点</h2>
+        <div class="seg" id="evalMode">
+          <button type="button" data-v="auto">アイテムの金額から</button>
+          <button type="button" data-v="level">レベルを決める</button>
+        </div>
+        <label class="row slider" id="levelRow">
+          <span>レベル</span>
+          <input type="range" id="level" min="1" max="18" step="1">
+          <output id="levelOut"></output>
+        </label>
+        <p class="note" id="evalNote"></p>
+      </section>
+
+      <section class="panel">
+        <h2>戦闘</h2>
+        <label class="row slider"><span>相手の減っている体力</span><input type="range" id="missing" min="0" max="90" step="5"><output id="missingOut"></output></label>
+        <label class="row slider"><span>DPS を測る長さ</span><input type="range" id="fightTime" min="3" max="15" step="1"><output id="fightTimeOut"></output></label>
+        <label class="row slider"><span>受けるダメージの物理の割合</span><input type="range" id="physShare" min="0" max="100" step="10"><output id="physShareOut"></output></label>
+        <label class="row"><span>スキルを上げる順</span><select id="order"></select></label>
+        <div id="champOpts"></div>
+      </section>
+
+      <section class="panel">
+        <h2>重視すること</h2>
+        <div id="weights"></div>
+      </section>
+
+      <section class="panel">
+        <h2>探し方</h2>
+        <div class="row"><span>完成アイテムの数</span><div class="seg small" id="count"></div></div>
+        <h3>ブーツ</h3>
+        <div class="tiles" id="boots"></div>
+        <h3>候補のアイテム</h3>
+        <div class="seg small" id="pickMode">
+          <button type="button" data-v="toggle">候補に入れる・外す</button>
+          <button type="button" data-v="lock"><span data-icon="lock"></span>必ず入れる</button>
+        </div>
+        <div class="pool-tools">
+          <button type="button" class="link" id="poolDefault">おすすめに戻す</button>
+          <button type="button" class="link" id="poolAll">すべて入れる</button>
+          <button type="button" class="link" id="poolNone">すべて外す</button>
+        </div>
+        <div id="pool"></div>
+        <p class="note" id="poolSummary"></p>
+      </section>
+    </aside>
+
+    <section class="content">
+      <section class="panel results">
+        <div class="results-head">
+          <h2>見つかったビルド</h2>
+          <div class="progress" id="progress" hidden><div class="bar"></div><span></span></div>
+          <span class="note" id="resultNote"></span>
+        </div>
+        <div class="table-wrap"><table class="rank" id="rank"></table></div>
+      </section>
+
+      <section class="panel detail" id="detail" hidden></section>
+
+      <details class="panel howto">
+        <summary><span data-icon="info"></span>計算のしかた</summary>
+        <div id="howto"></div>
+      </details>
+    </section>
+  </main>
+
+  <button type="button" class="version" id="version">v0.1</button>
+
+  <script src="js/version-history.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

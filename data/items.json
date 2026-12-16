@@ -1,0 +1,7416 @@
+[
+ {
+  "id": 1001,
+  "name": "ブーツ",
+  "nameEn": "Boots",
+  "kind": "basic",
+  "price": 300,
+  "total": 300,
+  "from": [],
+  "stats": {
+   "ms": 25.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsOfSpeed",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/1001.png"
+ },
+ {
+  "id": 1004,
+  "name": "フェアリー チャーム",
+  "nameEn": "Faerie Charm",
+  "kind": "basic",
+  "price": 200,
+  "total": 200,
+  "from": [],
+  "stats": {
+   "manaRegenPct": 0.5
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1004.png"
+ },
+ {
+  "id": 1006,
+  "name": "再生の珠",
+  "nameEn": "Rejuvenation Bead",
+  "kind": "basic",
+  "price": 300,
+  "total": 300,
+  "from": [],
+  "stats": {
+   "hpRegenPct": 1.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1006.png"
+ },
+ {
+  "id": 1011,
+  "name": "ジャイアント ベルト",
+  "nameEn": "Giant's Belt",
+  "kind": "component",
+  "price": 500,
+  "total": 900,
+  "from": [
+   1028
+  ],
+  "stats": {
+   "hp": 350.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1011.png"
+ },
+ {
+  "id": 1018,
+  "name": "アジリティ クローク",
+  "nameEn": "Cloak of Agility",
+  "kind": "basic",
+  "price": 600,
+  "total": 600,
+  "from": [],
+  "stats": {
+   "crit": 0.15
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1018.png"
+ },
+ {
+  "id": 1026,
+  "name": "ブラスティング ワンド",
+  "nameEn": "Blasting Wand",
+  "kind": "basic",
+  "price": 850,
+  "total": 850,
+  "from": [],
+  "stats": {
+   "ap": 45.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1026.png"
+ },
+ {
+  "id": 1027,
+  "name": "サファイア クリスタル",
+  "nameEn": "Sapphire Crystal",
+  "kind": "basic",
+  "price": 300,
+  "total": 300,
+  "from": [],
+  "stats": {
+   "mana": 300.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1027.png"
+ },
+ {
+  "id": 1028,
+  "name": "ルビー クリスタル",
+  "nameEn": "Ruby Crystal",
+  "kind": "basic",
+  "price": 400,
+  "total": 400,
+  "from": [],
+  "stats": {
+   "hp": 150.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1028.png"
+ },
+ {
+  "id": 1029,
+  "name": "クロース アーマー",
+  "nameEn": "Cloth Armor",
+  "kind": "basic",
+  "price": 300,
+  "total": 300,
+  "from": [],
+  "stats": {
+   "armor": 15.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1029.png"
+ },
+ {
+  "id": 1031,
+  "name": "チェイン ベスト",
+  "nameEn": "Chain Vest",
+  "kind": "component",
+  "price": 500,
+  "total": 800,
+  "from": [
+   1029
+  ],
+  "stats": {
+   "armor": 40.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1031.png"
+ },
+ {
+  "id": 1033,
+  "name": "ヌルマジック マント",
+  "nameEn": "Null-Magic Mantle",
+  "kind": "basic",
+  "price": 400,
+  "total": 400,
+  "from": [],
+  "stats": {
+   "mr": 20.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1033.png"
+ },
+ {
+  "id": 1036,
+  "name": "ロング ソード",
+  "nameEn": "Long Sword",
+  "kind": "basic",
+  "price": 350,
+  "total": 350,
+  "from": [],
+  "stats": {
+   "ad": 10.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1036.png"
+ },
+ {
+  "id": 1037,
+  "name": "ピッケル",
+  "nameEn": "Pickaxe",
+  "kind": "basic",
+  "price": 875,
+  "total": 875,
+  "from": [],
+  "stats": {
+   "ad": 25.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1037.png"
+ },
+ {
+  "id": 1038,
+  "name": "B. F. ソード",
+  "nameEn": "B. F. Sword",
+  "kind": "basic",
+  "price": 1300,
+  "total": 1300,
+  "from": [],
+  "stats": {
+   "ad": 40.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1038.png"
+ },
+ {
+  "id": 1042,
+  "name": "ダガー",
+  "nameEn": "Dagger",
+  "kind": "basic",
+  "price": 250,
+  "total": 250,
+  "from": [],
+  "stats": {
+   "as": 0.1
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1042.png"
+ },
+ {
+  "id": 1043,
+  "name": "リカーブ ボウ",
+  "nameEn": "Recurve Bow",
+  "kind": "component",
+  "price": 450,
+  "total": 700,
+  "from": [
+   1042
+  ],
+  "stats": {
+   "as": 0.15
+  },
+  "values": {
+   "OnHitDamage": 15.0
+  },
+  "calcs": {
+   "{e4493c5b}": {
+    "DamageType": 0,
+    "mFormulaParts": [
+     {
+      "mDataValue": "OnHitDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1043.png"
+ },
+ {
+  "id": 1052,
+  "name": "増魔の書",
+  "nameEn": "Amplifying Tome",
+  "kind": "basic",
+  "price": 400,
+  "total": 400,
+  "from": [],
+  "stats": {
+   "ap": 20.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1052.png"
+ },
+ {
+  "id": 1053,
+  "name": "ヴァンパイア セプター",
+  "nameEn": "Vampiric Scepter",
+  "kind": "component",
+  "price": 550,
+  "total": 900,
+  "from": [
+   1036
+  ],
+  "stats": {
+   "ad": 15.0,
+   "lifesteal": 0.07
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1053.png"
+ },
+ {
+  "id": 1057,
+  "name": "ネガトロン クローク",
+  "nameEn": "Negatron Cloak",
+  "kind": "component",
+  "price": 450,
+  "total": 850,
+  "from": [
+   1033
+  ],
+  "stats": {
+   "mr": 45.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1057.png"
+ },
+ {
+  "id": 1058,
+  "name": "ムダニ デカイ ロッド",
+  "nameEn": "Needlessly Large Rod",
+  "kind": "basic",
+  "price": 1200,
+  "total": 1200,
+  "from": [],
+  "stats": {
+   "ap": 65.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/1058.png"
+ },
+ {
+  "id": 2019,
+  "name": "スチール シジル",
+  "nameEn": "Steel Sigil",
+  "kind": "component",
+  "price": 150,
+  "total": 1100,
+  "from": [
+   1029,
+   1036,
+   1029
+  ],
+  "stats": {
+   "ad": 15.0,
+   "armor": 30.0
+  },
+  "values": {
+   "FlatDR": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2019.png"
+ },
+ {
+  "id": 2020,
+  "name": "ブルータライザー",
+  "nameEn": "The Brutalizer",
+  "kind": "component",
+  "price": 212,
+  "total": 1337,
+  "from": [
+   2022,
+   1037
+  ],
+  "stats": {
+   "ad": 25.0,
+   "ah": 10.0,
+   "lethality": 5.0
+  },
+  "values": {
+   "LethalityAmount": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2020.png"
+ },
+ {
+  "id": 2021,
+  "name": "トンネル掘り",
+  "nameEn": "Tunneler",
+  "kind": "component",
+  "price": 400,
+  "total": 1150,
+  "from": [
+   1036,
+   1028
+  ],
+  "stats": {
+   "ad": 15.0,
+   "hp": 250.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2021.png"
+ },
+ {
+  "id": 2022,
+  "name": "輝きのモート",
+  "nameEn": "Glowing Mote",
+  "kind": "basic",
+  "price": 250,
+  "total": 250,
+  "from": [],
+  "stats": {
+   "ah": 5.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2022.png"
+ },
+ {
+  "id": 2065,
+  "name": "シュレリアの戦歌",
+  "nameEn": "Shurelya's Battlesong",
+  "kind": "legendary",
+  "price": 400,
+  "total": 2200,
+  "from": [
+   3113,
+   4642
+  ],
+  "stats": {
+   "ap": 50.0,
+   "ah": 15.0,
+   "msPct": 0.04,
+   "manaRegenPct": 1.25
+  },
+  "values": {
+   "ActiveMoveSpeed": 0.3,
+   "BuffDuration": 4.0,
+   "ActiveCooldown": 75.0,
+   "ItemRange": 1000.0,
+   "PerChampCD": 4.0,
+   "Cooldown": 75.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2065.png"
+ },
+ {
+  "id": 2420,
+  "name": "シーカー アームガード",
+  "nameEn": "Seeker's Armguard",
+  "kind": "component",
+  "price": 500,
+  "total": 1600,
+  "from": [
+   1052,
+   1029,
+   1052
+  ],
+  "stats": {
+   "ap": 40.0,
+   "armor": 25.0
+  },
+  "values": {
+   "Duration": 2.5
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "StopwatchGroup"
+  ],
+  "icon": "data/icons/items/2420.png"
+ },
+ {
+  "id": 2501,
+  "name": "覇王のブラッドメイル",
+  "nameEn": "Overlord's Bloodmail",
+  "kind": "legendary",
+  "price": 1000,
+  "total": 3300,
+  "from": [
+   2021,
+   2021
+  ],
+  "stats": {
+   "ad": 40.0,
+   "hp": 550.0
+  },
+  "values": {
+   "HPToADPercentage": 0.025,
+   "MissingHealthAD": 0.1,
+   "MissingHealthThreshold": 0.7
+  },
+  "calcs": {
+   "RemainingHealthThreshold": {
+    "mMultiplier": {
+     "mNumber": -1.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": -1.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mDataValue": "MissingHealthThreshold",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2501.png"
+ },
+ {
+  "id": 2502,
+  "name": "終わりなき絶望",
+  "nameEn": "Unending Despair",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2800,
+  "from": [
+   1031,
+   3067,
+   1028
+  ],
+  "stats": {
+   "hp": 400.0,
+   "armor": 50.0,
+   "ah": 15.0
+  },
+  "values": {
+   "DrainRange": 650.0,
+   "Cooldown": 4.0,
+   "BonusHealthDrainPercentage": 0.03,
+   "HealMultiplier": 2.5
+  },
+  "calcs": {
+   "DrainCalc": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mDataValue": "BonusHealthDrainPercentage",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "HealCalc": {
+    "mMultiplier": {
+     "mDataValue": "HealMultiplier",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "mSpellCalculationKey": "DrainCalc",
+      "__type": "{f3cbe7b2}"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2502.png"
+ },
+ {
+  "id": 2503,
+  "name": "黒炎のトーチ",
+  "nameEn": "Blackfire Torch",
+  "kind": "legendary",
+  "price": 700,
+  "total": 2800,
+  "from": [
+   3802,
+   2508
+  ],
+  "stats": {
+   "ap": 80.0,
+   "mana": 600.0,
+   "ah": 20.0
+  },
+  "values": {
+   "BurnFlatDamagePerSecond": 20.0,
+   "APRatio": 0.02,
+   "BurnDuration": 3.0,
+   "MonsterDamageBonus": 20.0,
+   "TickFrequency": 0.5,
+   "APPerStack": 0.04,
+   "MinionDPS": 20.0,
+   "MinionAP": 0.02,
+   "MonsterDPS": 40.0,
+   "MonsterAP": 0.02
+  },
+  "calcs": {
+   "BurnDamagePerSecondCalc": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BurnFlatDamagePerSecond",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MinionBurnCalc": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "{9adc0c64}",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "MinionAP",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MonsterBurnCalc": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "{afd69c5a}",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "{434396e0}",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2503.png"
+ },
+ {
+  "id": 2504,
+  "name": "ケイニック ルーケルン",
+  "nameEn": "Kaenic Rookern",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2900,
+  "from": [
+   3211,
+   1057
+  ],
+  "stats": {
+   "hp": 400.0,
+   "mr": 80.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "ShieldAmount": 0.15,
+   "OutOfCombatDuration": 15.0
+  },
+  "calcs": {
+   "ShieldCalc": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "ShieldAmount",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2504.png"
+ },
+ {
+  "id": 2508,
+  "name": "運命の灰",
+  "nameEn": "Fated Ashes",
+  "kind": "component",
+  "price": 500,
+  "total": 900,
+  "from": [
+   1052
+  ],
+  "stats": {
+   "ap": 30.0
+  },
+  "values": {
+   "BurnFlatDamagePerSecond": 5.0,
+   "BurnDuration": 3.0,
+   "MonsterDamageBonus": 15.0,
+   "TickFrequency": 0.5
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2508.png"
+ },
+ {
+  "id": 2510,
+  "name": "黄昏と暁",
+  "nameEn": "Dusk and Dawn",
+  "kind": "legendary",
+  "price": 300,
+  "total": 3100,
+  "from": [
+   3057,
+   1026,
+   3067,
+   1042
+  ],
+  "stats": {
+   "hp": 300.0,
+   "ap": 60.0,
+   "ah": 20.0,
+   "as": 0.2
+  },
+  "values": {
+   "SpellbladeCooldown": 1.5,
+   "Cooldown": 1.5
+  },
+  "calcs": {
+   "SpellbladeDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mCoefficient": 0.75,
+      "__type": "StatByCoefficientCalculationPart"
+     },
+     {
+      "mCoefficient": 0.10000000149011612,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "SpellbladeHealing": {
+    "mFormulaParts": [
+     {
+      "mCoefficient": 0.10000000149011612,
+      "__type": "StatByCoefficientCalculationPart"
+     },
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mCoefficient": 0.029999999329447746,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2510.png"
+ },
+ {
+  "id": 2512,
+  "name": "フィーンドハンターの矢",
+  "nameEn": "Fiendhunter Bolts",
+  "kind": "legendary",
+  "price": 850,
+  "total": 2650,
+  "from": [
+   3086,
+   3144
+  ],
+  "stats": {
+   "as": 0.45,
+   "crit": 0.25,
+   "msPct": 0.04
+  },
+  "values": {
+   "UltimateHaste": 30.0,
+   "Cooldown": 45.0,
+   "Duration": 8.0,
+   "BonusTrueDamage": 0.15,
+   "BonusAS": 0.5,
+   "NumberOfAttacks": 3.0,
+   "CritModifier": 0.8
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2512.png"
+ },
+ {
+  "id": 2517,
+  "name": "終わりなき飢え",
+  "nameEn": "Endless Hunger",
+  "kind": "legendary",
+  "price": 825,
+  "total": 3100,
+  "from": [
+   3133,
+   1037,
+   1036
+  ],
+  "stats": {
+   "ad": 65.0,
+   "omnivamp": 0.05,
+   "tenacity": 0.2
+  },
+  "values": {
+   "OmnivampOnTakedown": 0.15,
+   "OmnivampDuration": 8.0,
+   "TakedownWindow": 3.0
+  },
+  "calcs": {
+   "{e4d9f16b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 5.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 2,
+      "mStatFormula": 2,
+      "mCoefficient": 0.12999999523162842,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{87892572}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 5.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 2,
+      "mStatFormula": 2,
+      "mCoefficient": 0.10000000149011612,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2517.png"
+ },
+ {
+  "id": 2520,
+  "name": "バスティオンブレイカー",
+  "nameEn": "Bastionbreaker",
+  "kind": "legendary",
+  "price": 663,
+  "total": 3000,
+  "from": [
+   2020,
+   3134
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 18.0,
+   "ah": 15.0
+  },
+  "values": {
+   "LethalityAmount": 18.0,
+   "Cooldown": 20.0,
+   "TakedownWindow": 3.0,
+   "BuffDuration": 25000.0,
+   "RangeModifier": 0.8,
+   "DoTDuration": 3.0,
+   "AbilityDamageRangeMod": 0.5
+  },
+  "calcs": {
+   "DamageCalc": {
+    "mFormulaParts": [
+     {
+      "mNumber": 300.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 29,
+      "mCoefficient": 25.0,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "{a99340ef}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "AbilityDamageCalc": {
+    "mFormulaParts": [
+     {
+      "mNumber": 40.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 29,
+      "mCoefficient": 1.5,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "{d62bdfef}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2520.png"
+ },
+ {
+  "id": 2522,
+  "name": "アクチュアライザー",
+  "nameEn": "Actualizer",
+  "kind": "legendary",
+  "price": 750,
+  "total": 2800,
+  "from": [
+   3802,
+   1026
+  ],
+  "stats": {
+   "ap": 90.0,
+   "mana": 300.0,
+   "ah": 10.0
+  },
+  "values": {
+   "Cooldown": 60.0,
+   "Duration": 8.0,
+   "ManaCostIncrease": 1.0,
+   "CooldownTick": 0.3,
+   "OverflowAddition": 3.0,
+   "OverflowRevert": 1.0
+  },
+  "calcs": {
+   "ManaCalc": {
+    "mMultiplier": {
+     "mNumber": 0.009999999776482582,
+     "__type": "NumberCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "mNumber": 15.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mCoefficient": 0.004999999888241291,
+      "mStatFormula": 2,
+      "__type": "AbilityResourceByCoefficientCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "mPrecision": 1,
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2522.png"
+ },
+ {
+  "id": 2523,
+  "name": "ヘクスオプティックC44",
+  "nameEn": "Hexoptics C44",
+  "kind": "legendary",
+  "price": 275,
+  "total": 2800,
+  "from": [
+   1037,
+   6670,
+   1036
+  ],
+  "stats": {
+   "ad": 55.0,
+   "crit": 0.25
+  },
+  "values": {
+   "ExtraRange": 100.0,
+   "TakedownWindow": 3.0,
+   "Duration": 8.0,
+   "MaxRange": 500.0,
+   "MaxDamageAmp": 0.1
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2523.png"
+ },
+ {
+  "id": 2524,
+  "name": "バンドルパイプ",
+  "nameEn": "Bandlepipes",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2300,
+  "from": [
+   3067,
+   1029,
+   1033
+  ],
+  "stats": {
+   "hp": 200.0,
+   "ah": 15.0,
+   "armor": 20.0,
+   "mr": 20.0
+  },
+  "values": {
+   "Cooldown": 0.0,
+   "EnemyDetectRange": 400.0,
+   "Duration": 8.0,
+   "MeleeAuraAttackSpeed": 0.3,
+   "AuraRange": 900.0,
+   "ASDuration": 1.0,
+   "MoveSpeed": 20.0,
+   "RangedAttackSpeedMultiplier": 0.667
+  },
+  "calcs": {
+   "BuffDuration": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "Duration",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "AuraAttackSpeed": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "{eb8d750f}",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "mRangedMultiplier": {
+     "mDataValue": "{ca6deae2}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/2524.png"
+ },
+ {
+  "id": 2525,
+  "name": "プロトプラズム ハーネス",
+  "nameEn": "Protoplasm Harness",
+  "kind": "legendary",
+  "price": 900,
+  "total": 2600,
+  "from": [
+   3067,
+   1011
+  ],
+  "stats": {
+   "hp": 600.0,
+   "ah": 20.0
+  },
+  "values": {
+   "LowHealthThreshold": 0.3,
+   "Duration": 5.0,
+   "MSAmount": 0.1,
+   "TenacityAmount": 0.25,
+   "Cooldown": 90.0,
+   "SizeIncrease": 0.15
+  },
+  "calcs": {
+   "TotalHealthRegen": {
+    "mFormulaParts": [
+     {
+      "mStartValue": 100.0,
+      "mEndValue": 400.0,
+      "__type": "ByCharLevelInterpolationCalculationPart"
+     },
+     {
+      "mStat": 1,
+      "mStatFormula": 2,
+      "mCoefficient": 1.75,
+      "__type": "StatByCoefficientCalculationPart"
+     },
+     {
+      "mStat": 6,
+      "mStatFormula": 2,
+      "mCoefficient": 1.75,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MaxHealthGain": {
+    "mFormulaParts": [
+     {
+      "mStartValue": 100.0,
+      "mEndValue": 300.0,
+      "__type": "ByCharLevelInterpolationCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "LifelineItems"
+  ],
+  "icon": "data/icons/items/2525.png"
+ },
+ {
+  "id": 3003,
+  "name": "アークエンジェル スタッフ",
+  "nameEn": "Archangel's Staff",
+  "kind": "legendary",
+  "price": 450,
+  "total": 2900,
+  "from": [
+   3070,
+   3802,
+   3108
+  ],
+  "stats": {
+   "ap": 70.0,
+   "mana": 600.0,
+   "ah": 25.0
+  },
+  "values": {
+   "ManaPerCharge": 5.0,
+   "ManaChargeAmmoCD": 8.0,
+   "ManaChargeMaxAmmo": 5.0,
+   "MaxMana": 360.0,
+   "InternalCDPerCastID": 6.5,
+   "APFromMana": 0.01
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "TearItems",
+   "LifelineItems",
+   "ManaFlowItems"
+  ],
+  "icon": "data/icons/items/3003.png"
+ },
+ {
+  "id": 3004,
+  "name": "マナムネ",
+  "nameEn": "Manamune",
+  "kind": "legendary",
+  "price": 1100,
+  "total": 2900,
+  "from": [
+   3070,
+   3133,
+   1036
+  ],
+  "stats": {
+   "ad": 35.0,
+   "mana": 500.0,
+   "ah": 15.0
+  },
+  "values": {
+   "ManaPerCharge": 3.0,
+   "ManaChargeAmmoCD": 8.0,
+   "ManaChargeMaxAmmo": 4.0,
+   "MaxMana": 360.0,
+   "TakedownMana": 0.0,
+   "InternalCDPerCastID": 6.5
+  },
+  "calcs": {
+   "BonusADFromMana": {
+    "mFormulaParts": [
+     {
+      "mCoefficient": 0.019999999552965164,
+      "__type": "AbilityResourceByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "TearItems",
+   "ManaFlowItems"
+  ],
+  "icon": "data/icons/items/3004.png"
+ },
+ {
+  "id": 3005,
+  "name": "ゴーストクローラー",
+  "nameEn": "Ghostcrawlers",
+  "kind": "boots",
+  "price": 700,
+  "total": 1000,
+  "from": [
+   1001
+  ],
+  "stats": {
+   "ms": 45.0
+  },
+  "values": {
+   "Cooldown": 60.0,
+   "MSBonus": 125.0,
+   "Duration": 6.0,
+   "FuzzyWallThreshold": 50.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3005.png"
+ },
+ {
+  "id": 3006,
+  "name": "バーサーカー ブーツ",
+  "nameEn": "Berserker's Greaves",
+  "kind": "boots",
+  "price": 300,
+  "total": 1100,
+  "from": [
+   1001,
+   1042,
+   1042
+  ],
+  "stats": {
+   "as": 0.3,
+   "ms": 45.0
+  },
+  "values": {
+   "FeatsAS": 0.05
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3006.png"
+ },
+ {
+  "id": 3008,
+  "name": "グラトナス ブーツ",
+  "nameEn": "Gluttonous Greaves",
+  "kind": "boots",
+  "price": 800,
+  "total": 1100,
+  "from": [
+   1001
+  ],
+  "stats": {
+   "ms": 45.0,
+   "omnivamp": 0.04
+  },
+  "values": {
+   "OmnivampOnTakedown": 0.006,
+   "MaxStacks": 10.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "BootsWithoutActives",
+   "Boots"
+  ],
+  "icon": "data/icons/items/3008.png"
+ },
+ {
+  "id": 3009,
+  "name": "スイフトネス ブーツ",
+  "nameEn": "Boots of Swiftness",
+  "kind": "boots",
+  "price": 700,
+  "total": 1000,
+  "from": [
+   1001
+  ],
+  "stats": {
+   "ms": 55.0
+  },
+  "values": {
+   "SlowResistTooltip": 25.0,
+   "FeatsMS": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3009.png"
+ },
+ {
+  "id": 3020,
+  "name": "ソーサラー シューズ",
+  "nameEn": "Sorcerer's Shoes",
+  "kind": "boots",
+  "price": 800,
+  "total": 1100,
+  "from": [
+   1001
+  ],
+  "stats": {
+   "magicPen": 12.0,
+   "ms": 45.0
+  },
+  "values": {
+   "FeatsMPen": 2.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3020.png"
+ },
+ {
+  "id": 3024,
+  "name": "グレイシャル バックラー",
+  "nameEn": "Glacial Buckler",
+  "kind": "component",
+  "price": 50,
+  "total": 900,
+  "from": [
+   1029,
+   1027,
+   2022
+  ],
+  "stats": {
+   "armor": 25.0,
+   "mana": 300.0,
+   "ah": 10.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3024.png"
+ },
+ {
+  "id": 3026,
+  "name": "ガーディアン エンジェル",
+  "nameEn": "Guardian Angel",
+  "kind": "legendary",
+  "price": 800,
+  "total": 3200,
+  "from": [
+   2019,
+   1038
+  ],
+  "stats": {
+   "ad": 55.0,
+   "armor": 45.0
+  },
+  "values": {
+   "Cooldown": 300.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3026.png"
+ },
+ {
+  "id": 3031,
+  "name": "インフィニティ エッジ",
+  "nameEn": "Infinity Edge",
+  "kind": "legendary",
+  "price": 725,
+  "total": 3500,
+  "from": [
+   1038,
+   1037,
+   1018
+  ],
+  "stats": {
+   "ad": 75.0,
+   "crit": 0.25,
+   "critDmg": 0.3
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3031.png"
+ },
+ {
+  "id": 3032,
+  "name": "ユン・タル ワイルドアロー",
+  "nameEn": "Yun Tal Wildarrows",
+  "kind": "legendary",
+  "price": 750,
+  "total": 3000,
+  "from": [
+   1038,
+   3144,
+   1036
+  ],
+  "stats": {
+   "ad": 50.0,
+   "as": 0.45,
+   "crit": 0.0
+  },
+  "values": {
+   "ASDuration": 6.0,
+   "CritMax": 25.0,
+   "Cooldown": 30.0,
+   "AACDR": 1.0,
+   "CritCDR": 2.0,
+   "ASMod": 0.3,
+   "CritPerStackMelee": 0.4,
+   "StackRangedMultiplier": 0.5
+  },
+  "calcs": {
+   "CritPerStackCalc": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "{52d90ad0}",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mPrecision": 1,
+    "mRangedMultiplier": {
+     "mDataValue": "{1eea3407}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3032.png"
+ },
+ {
+  "id": 3033,
+  "name": "モータル リマインダー",
+  "nameEn": "Mortal Reminder",
+  "kind": "legendary",
+  "price": 150,
+  "total": 3000,
+  "from": [
+   3123,
+   3035,
+   1018
+  ],
+  "stats": {
+   "ad": 35.0,
+   "armorPenPct": 0.3,
+   "crit": 0.25
+  },
+  "values": {
+   "GrievousDuration": 3.0,
+   "GrievousAmount": 0.4
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "LastWhisper"
+  ],
+  "icon": "data/icons/items/3033.png"
+ },
+ {
+  "id": 3035,
+  "name": "ラスト ウィスパー",
+  "nameEn": "Last Whisper",
+  "kind": "component",
+  "price": 750,
+  "total": 1450,
+  "from": [
+   1036,
+   1036
+  ],
+  "stats": {
+   "ad": 20.0,
+   "armorPenPct": 0.18
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default",
+   "LastWhisper"
+  ],
+  "icon": "data/icons/items/3035.png"
+ },
+ {
+  "id": 3036,
+  "name": "ドミニク リガード",
+  "nameEn": "Lord Dominik's Regards",
+  "kind": "legendary",
+  "price": 550,
+  "total": 3300,
+  "from": [
+   3035,
+   6670
+  ],
+  "stats": {
+   "ad": 35.0,
+   "armorPenPct": 0.35,
+   "crit": 0.25
+  },
+  "values": {
+   "MaxBonusDamagePercent": 0.15,
+   "MaxBonusHealth": 1500.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "LastWhisper"
+  ],
+  "icon": "data/icons/items/3036.png"
+ },
+ {
+  "id": 3039,
+  "name": "アトマの報い",
+  "nameEn": "Atma's Reckoning",
+  "kind": "legendary",
+  "price": 500,
+  "total": 2900,
+  "from": [
+   1011,
+   1018,
+   1011
+  ],
+  "stats": {
+   "hp": 700.0,
+   "crit": 0.2,
+   "ah": 10.0
+  },
+  "values": {
+   "BonusCritCap": 0.3,
+   "BonusCritPerHundred": 0.01
+  },
+  "calcs": {
+   "{a6bd9178}": {
+    "mMultiplier": {
+     "mStat": 12,
+     "mStatFormula": 2,
+     "mCoefficient": 1.0,
+     "__type": "StatByCoefficientCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "mDataValue": "BonusCritPerHundred",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3039.png"
+ },
+ {
+  "id": 3044,
+  "name": "ファージ",
+  "nameEn": "Phage",
+  "kind": "component",
+  "price": 350,
+  "total": 1100,
+  "from": [
+   1028,
+   1036
+  ],
+  "stats": {
+   "ad": 15.0,
+   "hp": 200.0
+  },
+  "values": {
+   "MoveSpeedBonus": 20.0,
+   "MoveSpeedDuration": 2.0,
+   "RangedMod": 0.5
+  },
+  "calcs": {
+   "MSBonusSplit": {
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "MoveSpeedBonus",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedMod",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3044.png"
+ },
+ {
+  "id": 3046,
+  "name": "ファントム ダンサー",
+  "nameEn": "Phantom Dancer",
+  "kind": "legendary",
+  "price": 950,
+  "total": 2650,
+  "from": [
+   1042,
+   3086,
+   1042
+  ],
+  "stats": {
+   "as": 0.65,
+   "crit": 0.25,
+   "msPct": 0.1
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3046.png"
+ },
+ {
+  "id": 3047,
+  "name": "プレート スチールキャップ",
+  "nameEn": "Plated Steelcaps",
+  "kind": "boots",
+  "price": 600,
+  "total": 1200,
+  "from": [
+   1001,
+   1029
+  ],
+  "stats": {
+   "armor": 25.0,
+   "ms": 45.0
+  },
+  "values": {
+   "FeatsArmor": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3047.png"
+ },
+ {
+  "id": 3050,
+  "name": "ジーク コンバージェンス",
+  "nameEn": "Zeke's Convergence",
+  "kind": "legendary",
+  "price": 700,
+  "total": 2200,
+  "from": [
+   3067,
+   1029,
+   1033
+  ],
+  "stats": {
+   "hp": 300.0,
+   "armor": 25.0,
+   "mr": 25.0,
+   "ah": 10.0
+  },
+  "values": {
+   "Duration": 5.0,
+   "Cooldown": 45.0,
+   "SlowAmount": 0.3,
+   "DamagePerSecond": 30.0,
+   "StormRadius": 350.0,
+   "UltimateHaste": 15.0,
+   "ReadyDuration": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3050.png"
+ },
+ {
+  "id": 3051,
+  "name": "ハースバウンド アックス",
+  "nameEn": "Hearthbound Axe",
+  "kind": "component",
+  "price": 250,
+  "total": 1200,
+  "from": [
+   1036,
+   1042,
+   1036
+  ],
+  "stats": {
+   "ad": 20.0,
+   "as": 0.2
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3051.png"
+ },
+ {
+  "id": 3053,
+  "name": "ステラックの篭手",
+  "nameEn": "Sterak's Gage",
+  "kind": "legendary",
+  "price": 775,
+  "total": 3200,
+  "from": [
+   1037,
+   2021,
+   1028
+  ],
+  "stats": {
+   "hp": 400.0,
+   "tenacity": 0.2
+  },
+  "values": {
+   "LowHealthThreshold": 0.3,
+   "ShieldDuration": 4.5,
+   "HealthPercent": 0.1,
+   "HealPercent": 0.02,
+   "RangedEffectiveness": 0.6,
+   "ReductionAmount": 0.5,
+   "BaseShieldRatio": 0.6,
+   "HealDuration": 5.0,
+   "ADtoAD": 0.5,
+   "TimeBeforeDecay": 0.75,
+   "TenacityDuration": 8.0,
+   "SizeIncrease": 0.1,
+   "TenacityAmount": 0.0,
+   "Cooldown": 90.0
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mSimpleTooltipCalculationDisplay": 6,
+    "mExpandedTooltipCalculationDisplay": 6,
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "HealPercent",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "BonusShield": {
+    "mMultiplier": {
+     "mBuffName": "{6faa06b7}",
+     "mCoefficient": 1.0,
+     "__type": "BuffCounterByCoefficientCalculationPart"
+    },
+    "mModifiedGameCalculation": "MeleeItemCalcValueB",
+    "__type": "GameCalculationModified"
+   },
+   "MeleeItemCalcValueB": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mDataValue": "HealthPercent",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValueB": {
+    "mMultiplier": {
+     "mDataValue": "RangedEffectiveness",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mSimpleTooltipCalculationDisplay": 6,
+    "mExpandedTooltipCalculationDisplay": 6,
+    "mModifiedGameCalculation": "MeleeItemCalcValueB",
+    "__type": "GameCalculationModified"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "tooltipOnly": true,
+    "mFormulaParts": [
+     {
+      "mCeiling": 3.0,
+      "mFloor": 2.0,
+      "mSubparts": [
+       {
+        "mStat": 31,
+        "mStatFormula": 1,
+        "mSubpart": {
+         "mNumber": 0.009999999776482582,
+         "__type": "NumberCalculationPart"
+        },
+        "__type": "StatBySubPartCalculationPart"
+       }
+      ],
+      "__type": "ClampSubPartsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mMultiplier": {
+     "mDataValue": "RangedEffectiveness",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "MeleeItemCalcValue",
+    "__type": "GameCalculationModified"
+   },
+   "ShieldSize": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mDataValue": "BaseShieldRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "BonusAD": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "ADtoAD",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "LifelineItems"
+  ],
+  "icon": "data/icons/items/3053.png"
+ },
+ {
+  "id": 3057,
+  "name": "シーン",
+  "nameEn": "Sheen",
+  "kind": "component",
+  "price": 650,
+  "total": 900,
+  "from": [
+   2022
+  ],
+  "stats": {
+   "ah": 10.0
+  },
+  "values": {
+   "SpellbladeCooldown": 1.5,
+   "Cooldown": 1.5
+  },
+  "calcs": {
+   "SpellbladeDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mCoefficient": 1.0,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3057.png"
+ },
+ {
+  "id": 3065,
+  "name": "スピリット ビサージュ",
+  "nameEn": "Spirit Visage",
+  "kind": "legendary",
+  "price": 650,
+  "total": 2700,
+  "from": [
+   3211,
+   3067
+  ],
+  "stats": {
+   "hp": 400.0,
+   "mr": 50.0,
+   "ah": 10.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "HealingIncrease": 0.25,
+   "ShieldIncrease": 0.25
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3065.png"
+ },
+ {
+  "id": 3066,
+  "name": "翼のムーンプレート",
+  "nameEn": "Winged Moonplate",
+  "kind": "component",
+  "price": 400,
+  "total": 800,
+  "from": [
+   1028
+  ],
+  "stats": {
+   "hp": 200.0,
+   "msPct": 0.04
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3066.png"
+ },
+ {
+  "id": 3067,
+  "name": "キンドルジェム",
+  "nameEn": "Kindlegem",
+  "kind": "component",
+  "price": 150,
+  "total": 800,
+  "from": [
+   1028,
+   2022
+  ],
+  "stats": {
+   "hp": 200.0,
+   "ah": 10.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3067.png"
+ },
+ {
+  "id": 3068,
+  "name": "サンファイア イージス",
+  "nameEn": "Sunfire Aegis",
+  "kind": "legendary",
+  "price": 700,
+  "total": 2800,
+  "from": [
+   6660,
+   1031,
+   1028
+  ],
+  "stats": {
+   "hp": 350.0,
+   "armor": 50.0,
+   "ah": 10.0
+  },
+  "values": {
+   "Range": 300.0,
+   "MinionMod": 0.5,
+   "MaxStacks": 1.0,
+   "DamageAmpPerStack": 0.0,
+   "StackDuration": 0.0,
+   "MonsterMod": 0.8,
+   "AuraDuration": 3.0,
+   "TicksPerSecond": 1.0,
+   "BaseDamagePerTickTOOLTIPONLY": 20.0,
+   "HPRatioPerTickTOOLTIPONLY": 1.5
+  },
+  "calcs": {
+   "DamagePerTick": {
+    "mFormulaParts": [
+     {
+      "mNumber": 20.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mCoefficient": 0.014999999664723873,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "DPS": {
+    "mMultiplier": {
+     "mDataValue": "TicksPerSecond",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "DamagePerTick",
+    "__type": "GameCalculationModified"
+   },
+   "{049cea52}": {
+    "mMultiplier": {
+     "mNumber": 1.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mModifiedGameCalculation": "DPS",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default",
+   "ImmolateItems"
+  ],
+  "icon": "data/icons/items/3068.png"
+ },
+ {
+  "id": 3070,
+  "name": "女神の涙",
+  "nameEn": "Tear of the Goddess",
+  "kind": "basic",
+  "price": 400,
+  "total": 400,
+  "from": [],
+  "stats": {
+   "mana": 240.0
+  },
+  "values": {
+   "ManaPerCharge": 3.0,
+   "ManaChargeAmmoCD": 8.0,
+   "BonusMinionDamage": 5.0,
+   "MaxMana": 360.0,
+   "TakedownMana": 0.0,
+   "ManaChargeMaxAmmo": 4.0,
+   "InternalCDPerCastID": 6.5
+  },
+  "calcs": {
+   "{592c02e8}": {
+    "DamageType": 0,
+    "mFormulaParts": [
+     {
+      "mDataValue": "BonusMinionDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "TearItems",
+   "ManaFlowItems"
+  ],
+  "icon": "data/icons/items/3070.png"
+ },
+ {
+  "id": 3071,
+  "name": "ブラック クリーバー",
+  "nameEn": "Black Cleaver",
+  "kind": "legendary",
+  "price": 225,
+  "total": 3000,
+  "from": [
+   3044,
+   3067,
+   1037
+  ],
+  "stats": {
+   "ad": 45.0,
+   "hp": 400.0,
+   "ah": 20.0
+  },
+  "values": {
+   "DebuffDuration": 6.0,
+   "MoveSpeedBonus": 20.0,
+   "MoveSpeedDuration": 2.0,
+   "InternalCD": 0.01,
+   "MaxStacks": 5.0,
+   "ShredPerStack": 0.06,
+   "RangedMod": 0.5
+  },
+  "calcs": {
+   "MSBonusSplit": {
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "MoveSpeedBonus",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedMod",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default",
+   "LastWhisper"
+  ],
+  "icon": "data/icons/items/3071.png"
+ },
+ {
+  "id": 3072,
+  "name": "ブラッドサースター",
+  "nameEn": "Bloodthirster",
+  "kind": "legendary",
+  "price": 325,
+  "total": 3400,
+  "from": [
+   1038,
+   1037,
+   1053
+  ],
+  "stats": {
+   "ad": 80.0,
+   "lifesteal": 0.15
+  },
+  "values": {
+   "Threshold": 0.7,
+   "DecayTime": 25.0
+  },
+  "calcs": {
+   "OvershieldCalc": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 165.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 9,
+        "mBonusPerLevelAtAndAfter": 15.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3072.png"
+ },
+ {
+  "id": 3073,
+  "name": "実験的ヘクスプレート",
+  "nameEn": "Experimental Hexplate",
+  "kind": "legendary",
+  "price": 500,
+  "total": 3000,
+  "from": [
+   2021,
+   1042,
+   3044
+  ],
+  "stats": {
+   "ad": 40.0,
+   "as": 0.2,
+   "hp": 450.0
+  },
+  "values": {
+   "UltimateHaste": 30.0,
+   "MovementSpeedBonus": 0.2,
+   "HasteDuration": 8.0,
+   "Cooldown": 30.0,
+   "BonusASRanged": 25.0,
+   "BonusASMelee": 50.0,
+   "BonusMSRanged": 10.0,
+   "BonusMSMelee": 20.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3073.png"
+ },
+ {
+  "id": 3074,
+  "name": "ラヴァナス ハイドラ",
+  "nameEn": "Ravenous Hydra",
+  "kind": "legendary",
+  "price": 150,
+  "total": 3300,
+  "from": [
+   3077,
+   1053,
+   3133
+  ],
+  "stats": {
+   "ad": 65.0,
+   "ah": 15.0,
+   "lifesteal": 0.12
+  },
+  "values": {
+   "CleaveRadius": 350.0,
+   "Cooldown": 10.0,
+   "Radius": 450.0,
+   "ActiveADRatio": 0.8,
+   "VampAmp": 1.0,
+   "MaxProcPerAuto": 10.0
+  },
+  "calcs": {
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.4000000059604645,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.20000000298023224,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "PrimaryDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mDataValue": "ActiveADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "CleaveItems"
+  ],
+  "icon": "data/icons/items/3074.png"
+ },
+ {
+  "id": 3075,
+  "name": "ソーンメイル",
+  "nameEn": "Thornmail",
+  "kind": "legendary",
+  "price": 450,
+  "total": 2450,
+  "from": [
+   3076,
+   1031,
+   1028
+  ],
+  "stats": {
+   "hp": 150.0,
+   "armor": 75.0
+  },
+  "values": {
+   "BaseDamage": 20.0,
+   "BonusArmorDamageRatio": 0.1,
+   "GrievousAmount": 0.4,
+   "GrievousDuration": 3.0,
+   "EnhancedGrievousAmount": 0.4
+  },
+  "calcs": {
+   "TotalDamage": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 1,
+      "mStatFormula": 2,
+      "mDataValue": "BonusArmorDamageRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3075.png"
+ },
+ {
+  "id": 3076,
+  "name": "ブランブル ベスト",
+  "nameEn": "Bramble Vest",
+  "kind": "component",
+  "price": 200,
+  "total": 800,
+  "from": [
+   1029,
+   1029
+  ],
+  "stats": {
+   "armor": 30.0
+  },
+  "values": {
+   "GrievousAmount": 0.4,
+   "GrievousDuration": 3.0,
+   "BaseDamage": 10.0,
+   "BonusArmorDamageRatio": 0.0
+  },
+  "calcs": {
+   "TotalDamage": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3076.png"
+ },
+ {
+  "id": 3077,
+  "name": "ティアマット",
+  "nameEn": "Tiamat",
+  "kind": "component",
+  "price": 500,
+  "total": 1200,
+  "from": [
+   1036,
+   1036
+  ],
+  "stats": {
+   "ad": 25.0
+  },
+  "values": {
+   "CleaveRadius": 350.0,
+   "Cooldown": 10.0,
+   "Radius": 450.0,
+   "ActiveADRatio": 0.75,
+   "MaxProcPerAuto": 10.0
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.4000000059604645,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.20000000298023224,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "PrimaryDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mDataValue": "ActiveADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "CleaveItems"
+  ],
+  "icon": "data/icons/items/3077.png"
+ },
+ {
+  "id": 3078,
+  "name": "トリニティ フォース",
+  "nameEn": "Trinity Force",
+  "kind": "legendary",
+  "price": 133,
+  "total": 3333,
+  "from": [
+   3057,
+   3044,
+   3051
+  ],
+  "stats": {
+   "ad": 36.0,
+   "as": 0.3,
+   "hp": 333.0,
+   "ah": 15.0
+  },
+  "values": {
+   "SpellbladeMultiplier": 2.0,
+   "MoveSpeedBonus": 20.0,
+   "MSDuration": 2.0,
+   "SpellbladeCooldown": 1.5,
+   "Cooldown": 1.5
+  },
+  "calcs": {
+   "SpellbladeDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "SpellbladeMultiplier",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{6e4cefdc}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 20.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3078.png"
+ },
+ {
+  "id": 3082,
+  "name": "ワーデン メイル",
+  "nameEn": "Warden's Mail",
+  "kind": "component",
+  "price": 400,
+  "total": 1000,
+  "from": [
+   1029,
+   1029
+  ],
+  "stats": {
+   "armor": 40.0
+  },
+  "values": {
+   "MaxHPRatio": 0.005,
+   "WardenDamageMax": 0.2,
+   "BlockBase": 15.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3082.png"
+ },
+ {
+  "id": 3083,
+  "name": "ワーモグ アーマー",
+  "nameEn": "Warmog's Armor",
+  "kind": "legendary",
+  "price": 500,
+  "total": 3100,
+  "from": [
+   1011,
+   1011,
+   3801
+  ],
+  "stats": {
+   "hp": 1000.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "MaxHealthRatio": 0.015,
+   "SecondsPerHeal": 0.5,
+   "HealthThreshold": 2000.0,
+   "OOCTimerChampion": 8.0,
+   "OOCTimer": 3.0,
+   "HPAmp": 0.12
+  },
+  "calcs": {
+   "TotalHealing": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "MaxHealthRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "TotalHealingTooltip": {
+    "mMultiplier": {
+     "mNumber": 2.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mModifiedGameCalculation": "TotalHealing",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3083.png"
+ },
+ {
+  "id": 3084,
+  "name": "心の鋼",
+  "nameEn": "Heartsteel",
+  "kind": "legendary",
+  "price": 400,
+  "total": 3000,
+  "from": [
+   1011,
+   3801,
+   1011
+  ],
+  "stats": {
+   "hp": 900.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "PerTargetCooldown": 30.0,
+   "BaseDamage": 70.0,
+   "HPRatio": 0.06,
+   "DamageToMaxHealthRatio": 0.1,
+   "DistanceToChampion": 700.0,
+   "NumTicksToTrigger": 6.0,
+   "RangeTrackingBuffDuration": 5.0,
+   "TrackerTickRate": 0.5,
+   "MaxHPRatio": 0.06,
+   "HealthSizeThreshold": 1000.0,
+   "SizeAmount": 0.03,
+   "SizeCap": 0.3,
+   "Cooldown": 30.0
+  },
+  "calcs": {
+   "DamageProcCalc": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 12,
+      "mDataValue": "HPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ProcHealthGain": {
+    "mMultiplier": {
+     "mDataValue": "DamageToMaxHealthRatio",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "DamageProcCalc",
+    "__type": "GameCalculationModified"
+   },
+   "TotalDemolishTime": {
+    "mMultiplier": {
+     "mDataValue": "NumTicksToTrigger",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "TrackerTickRate",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "DamageCalc": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "MaxHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3084.png"
+ },
+ {
+  "id": 3085,
+  "name": "ルナーン ハリケーン",
+  "nameEn": "Runaan's Hurricane",
+  "kind": "legendary",
+  "price": 850,
+  "total": 2650,
+  "from": [
+   3086,
+   3144
+  ],
+  "stats": {
+   "as": 0.4,
+   "crit": 0.25,
+   "msPct": 0.05
+  },
+  "values": {
+   "BoltMinPercent": 40.0,
+   "BoltMaxPercent": 40.0,
+   "ExtraRangeOnBoltCheck": 65.0,
+   "OnHitDamage": 0.0
+  },
+  "calcs": {
+   "BoltDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mSubpart": {
+       "mNumber": 0.6000000238418579,
+       "__type": "NumberCalculationPart"
+      },
+      "__type": "StatBySubPartCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{232dac8a}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 0.6000000238418579,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3085.png"
+ },
+ {
+  "id": 3086,
+  "name": "ジール",
+  "nameEn": "Zeal",
+  "kind": "component",
+  "price": 350,
+  "total": 1200,
+  "from": [
+   1018,
+   1042
+  ],
+  "stats": {
+   "as": 0.15,
+   "crit": 0.15,
+   "msPct": 0.04
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3086.png"
+ },
+ {
+  "id": 3087,
+  "name": "スタティック シヴ",
+  "nameEn": "Statikk Shiv",
+  "kind": "legendary",
+  "price": 625,
+  "total": 3000,
+  "from": [
+   3144,
+   3113,
+   1037
+  ],
+  "stats": {
+   "ad": 45.0,
+   "ap": 45.0,
+   "as": 0.3,
+   "msPct": 0.04
+  },
+  "values": {
+   "BounceDelay": 0.0,
+   "BounceRange": 500.0,
+   "BonusEnergizedStacks": 9.0,
+   "ChainDamage": 60.0,
+   "NonChampChainDamage": 90.0
+  },
+  "calcs": {
+   "BounceCount": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 4.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 6,
+        "mAdditionalBonusAtThisLevel": 1.0,
+        "__type": "Breakpoint"
+       },
+       {
+        "mLevel": 10,
+        "mAdditionalBonusAtThisLevel": 1.0,
+        "__type": "Breakpoint"
+       },
+       {
+        "mLevel": 14,
+        "mAdditionalBonusAtThisLevel": 1.0,
+        "__type": "Breakpoint"
+       },
+       {
+        "mLevel": 20,
+        "mAdditionalBonusAtThisLevel": 1.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3087.png"
+ },
+ {
+  "id": 3089,
+  "name": "ラバドン デスキャップ",
+  "nameEn": "Rabadon's Deathcap",
+  "kind": "legendary",
+  "price": 1100,
+  "total": 3500,
+  "from": [
+   1058,
+   1058
+  ],
+  "stats": {
+   "ap": 130.0
+  },
+  "values": {
+   "APAmp": 0.3
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "APMultiplier"
+  ],
+  "icon": "data/icons/items/3089.png"
+ },
+ {
+  "id": 3091,
+  "name": "ウィッツ エンド",
+  "nameEn": "Wit's End",
+  "kind": "legendary",
+  "price": 550,
+  "total": 2800,
+  "from": [
+   1043,
+   1057,
+   1043
+  ],
+  "stats": {
+   "as": 0.5,
+   "mr": 45.0,
+   "tenacity": 0.2
+  },
+  "values": {},
+  "calcs": {
+   "OnHitDamage": {
+    "DamageType": 1,
+    "mFormulaParts": [
+     {
+      "mNumber": 45.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3091.png"
+ },
+ {
+  "id": 3094,
+  "name": "ラピッド ファイアキャノン",
+  "nameEn": "Rapid Firecannon",
+  "kind": "legendary",
+  "price": 850,
+  "total": 2650,
+  "from": [
+   3086,
+   3144
+  ],
+  "stats": {
+   "as": 0.35,
+   "crit": 0.25,
+   "msPct": 0.04
+  },
+  "values": {
+   "RangePercentIncrease": 0.35,
+   "MaxRangeIncrease": 150.0,
+   "BonusDamage": 40.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3094.png"
+ },
+ {
+  "id": 3095,
+  "name": "ストームレイザー",
+  "nameEn": "Stormrazor",
+  "kind": "legendary",
+  "price": 700,
+  "total": 3200,
+  "from": [
+   1038,
+   1018,
+   3144
+  ],
+  "stats": {
+   "ad": 50.0,
+   "as": 0.25,
+   "crit": 0.25
+  },
+  "values": {
+   "BuffStrength": 0.45,
+   "BuffDuration": 1.5
+  },
+  "calcs": {
+   "TotalProcDamage": {
+    "mFormulaParts": [
+     {
+      "mNumber": 100.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3095.png"
+ },
+ {
+  "id": 3100,
+  "name": "リッチ ベイン",
+  "nameEn": "Lich Bane",
+  "kind": "legendary",
+  "price": 250,
+  "total": 2900,
+  "from": [
+   3057,
+   3113,
+   1026
+  ],
+  "stats": {
+   "ap": 100.0,
+   "msPct": 0.06,
+   "ah": 10.0
+  },
+  "values": {
+   "SpellbladeCooldown": 1.5,
+   "LichBaneAPValue": 0.45,
+   "SpellbladeADRatio": 0.75,
+   "SheenASBuff": 0.5,
+   "Cooldown": 1.5,
+   "SpellBladeDuration": 10.0
+  },
+  "calcs": {
+   "SpellbladeDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "SpellbladeADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "LichBaneAPValue",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3100.png"
+ },
+ {
+  "id": 3102,
+  "name": "バンシー ヴェール",
+  "nameEn": "Banshee's Veil",
+  "kind": "legendary",
+  "price": 200,
+  "total": 3000,
+  "from": [
+   1058,
+   4632
+  ],
+  "stats": {
+   "ap": 105.0,
+   "mr": 40.0
+  },
+  "values": {
+   "Cooldown": 40.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3102.png"
+ },
+ {
+  "id": 3107,
+  "name": "リデンプション",
+  "nameEn": "Redemption",
+  "kind": "legendary",
+  "price": 850,
+  "total": 2300,
+  "from": [
+   3108,
+   3114
+  ],
+  "stats": {
+   "ap": 30.0,
+   "ah": 15.0,
+   "manaRegenPct": 1.0,
+   "hsp": 0.1
+  },
+  "values": {
+   "HealMin": 150.0,
+   "HealMax": 350.0,
+   "DamageToChampions": 0.1,
+   "Cooldown": 90.0,
+   "AOESize": 550.0,
+   "CastRange": 5500.0,
+   "DiminishedEffect": 0.5,
+   "DiminishedTimer": 8.0,
+   "HPRegenIncrease": 0.25,
+   "BaseManaRegen": 0.25
+  },
+  "calcs": {
+   "HealAmount": {
+    "mFormulaParts": [
+     {
+      "mSubparts": [
+       {
+        "mDataValue": "HealMin",
+        "__type": "NamedDataValueCalculationPart"
+       },
+       {
+        "mPart1": {
+         "mEndValue": 1.0,
+         "__type": "ByCharLevelInterpolationCalculationPart"
+        },
+        "mPart2": {
+         "mSubparts": [
+          {
+           "mSubparts": [
+            {
+             "mPart1": {
+              "mDataValue": "HealMin",
+              "__type": "NamedDataValueCalculationPart"
+             },
+             "mPart2": {
+              "mNumber": -1.0,
+              "__type": "NumberCalculationPart"
+             },
+             "__type": "ProductOfSubPartsCalculationPart"
+            },
+            {
+             "mDataValue": "HealMax",
+             "__type": "NamedDataValueCalculationPart"
+            }
+           ],
+           "__type": "SumOfSubPartsCalculationPart"
+          }
+         ],
+         "__type": "SumOfSubPartsCalculationPart"
+        },
+        "__type": "ProductOfSubPartsCalculationPart"
+       }
+      ],
+      "__type": "SumOfSubPartsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3107.png"
+ },
+ {
+  "id": 3108,
+  "name": "フィンディッシュの古書",
+  "nameEn": "Fiendish Codex",
+  "kind": "component",
+  "price": 200,
+  "total": 850,
+  "from": [
+   1052,
+   2022
+  ],
+  "stats": {
+   "ap": 25.0,
+   "ah": 10.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3108.png"
+ },
+ {
+  "id": 3109,
+  "name": "騎士の誓い",
+  "nameEn": "Knight's Vow",
+  "kind": "legendary",
+  "price": 400,
+  "total": 2300,
+  "from": [
+   3067,
+   1031,
+   1006
+  ],
+  "stats": {
+   "hp": 200.0,
+   "armor": 40.0,
+   "ah": 10.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "DamageRedirection": 0.14,
+   "DamageRedirectionThreshold": 0.3,
+   "TetherRange": 1250.0,
+   "AllyHealingConversion": 0.12,
+   "Cooldown": 60.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3109.png"
+ },
+ {
+  "id": 3110,
+  "name": "フローズン ハート",
+  "nameEn": "Frozen Heart",
+  "kind": "legendary",
+  "price": 600,
+  "total": 2500,
+  "from": [
+   3082,
+   3024
+  ],
+  "stats": {
+   "armor": 75.0,
+   "mana": 400.0,
+   "ah": 20.0
+  },
+  "values": {
+   "ASPDSlow": -0.2,
+   "AuraRadius": 700.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3110.png"
+ },
+ {
+  "id": 3111,
+  "name": "マーキュリー ブーツ",
+  "nameEn": "Mercury's Treads",
+  "kind": "boots",
+  "price": 550,
+  "total": 1250,
+  "from": [
+   1001,
+   1033
+  ],
+  "stats": {
+   "mr": 20.0,
+   "ms": 45.0,
+   "tenacity": 0.3
+  },
+  "values": {
+   "FeatsMR": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3111.png"
+ },
+ {
+  "id": 3113,
+  "name": "エーテル ウィスプ",
+  "nameEn": "Aether Wisp",
+  "kind": "component",
+  "price": 500,
+  "total": 900,
+  "from": [
+   1052
+  ],
+  "stats": {
+   "ap": 30.0,
+   "msPct": 0.04
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3113.png"
+ },
+ {
+  "id": 3114,
+  "name": "フォビドゥン アイドル",
+  "nameEn": "Forbidden Idol",
+  "kind": "component",
+  "price": 400,
+  "total": 600,
+  "from": [
+   1004
+  ],
+  "stats": {
+   "manaRegenPct": 0.5,
+   "hsp": 0.08
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3114.png"
+ },
+ {
+  "id": 3115,
+  "name": "ナッシャー トゥース",
+  "nameEn": "Nashor's Tooth",
+  "kind": "legendary",
+  "price": 500,
+  "total": 2900,
+  "from": [
+   1043,
+   1026,
+   3108
+  ],
+  "stats": {
+   "ap": 80.0,
+   "as": 0.5,
+   "ah": 15.0
+  },
+  "values": {
+   "NashorsBaseValue": 15.0,
+   "NashorsAPValue": 0.15
+  },
+  "calcs": {
+   "TotalOnHitDamage": {
+    "DamageType": 1,
+    "mFormulaParts": [
+     {
+      "mDataValue": "NashorsBaseValue",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "NashorsAPValue",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3115.png"
+ },
+ {
+  "id": 3116,
+  "name": "リーライ クリスタル セプター",
+  "nameEn": "Rylai's Crystal Scepter",
+  "kind": "legendary",
+  "price": 450,
+  "total": 2600,
+  "from": [
+   1026,
+   1011,
+   1052
+  ],
+  "stats": {
+   "ap": 65.0,
+   "hp": 400.0
+  },
+  "values": {
+   "SlowAmount": 0.3,
+   "SlowDuration": 1.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3116.png"
+ },
+ {
+  "id": 3118,
+  "name": "マリグナンス",
+  "nameEn": "Malignance",
+  "kind": "legendary",
+  "price": 650,
+  "total": 2700,
+  "from": [
+   3802,
+   1026
+  ],
+  "stats": {
+   "ap": 90.0,
+   "mana": 600.0,
+   "ah": 15.0
+  },
+  "values": {
+   "AOESize": 250.0,
+   "UltimateHaste": 20.0,
+   "GroundDuration": 3.0,
+   "BaseDamage": 60.0,
+   "APRatio": 0.05,
+   "MaxRadius": 550.0
+  },
+  "calcs": {
+   "{8e8f7a34}": {
+    "mMultiplier": {
+     "mNumber": 0.25,
+     "__type": "NumberCalculationPart"
+    },
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MagicResistanceShred": {
+    "mFormulaParts": [
+     {
+      "mNumber": 10.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "GroundBurnDamagePerTickTooltipOnly": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3118.png"
+ },
+ {
+  "id": 3119,
+  "name": "冬の訪れ",
+  "nameEn": "Winter's Approach",
+  "kind": "legendary",
+  "price": 300,
+  "total": 2400,
+  "from": [
+   3070,
+   1011,
+   3067
+  ],
+  "stats": {
+   "hp": 550.0,
+   "mana": 500.0,
+   "ah": 15.0
+  },
+  "values": {
+   "ManaPerCharge": 3.0,
+   "ManaChargeAmmoCD": 8.0,
+   "ManaChargeMaxAmmo": 4.0,
+   "MaxMana": 360.0,
+   "InternalCDPerCastID": 6.5
+  },
+  "calcs": {
+   "BonusHPFromMana": {
+    "mFormulaParts": [
+     {
+      "mCoefficient": 0.15000000596046448,
+      "mStatFormula": 2,
+      "__type": "AbilityResourceByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "TearItems"
+  ],
+  "icon": "data/icons/items/3119.png"
+ },
+ {
+  "id": 3123,
+  "name": "エクスキューショナー コーリング",
+  "nameEn": "Executioner's Calling",
+  "kind": "component",
+  "price": 450,
+  "total": 800,
+  "from": [
+   1036
+  ],
+  "stats": {
+   "ad": 15.0
+  },
+  "values": {
+   "GrievousDuration": 3.0,
+   "GrievousAmount": 0.4
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3123.png"
+ },
+ {
+  "id": 3124,
+  "name": "グインソー レイジブレード",
+  "nameEn": "Guinsoo's Rageblade",
+  "kind": "legendary",
+  "price": 1025,
+  "total": 3000,
+  "from": [
+   1052,
+   1043,
+   1037
+  ],
+  "stats": {
+   "ad": 30.0,
+   "ap": 30.0,
+   "as": 0.25
+  },
+  "values": {
+   "OnHitDamage": 30.0,
+   "MythicArmorPen": 0.0,
+   "MythicMagicPen": 0.0,
+   "AttackSpeedPerStack": 0.08,
+   "MaxStacks": 4.0,
+   "BuffDuration": 4.0,
+   "CritChancePerStep": 0.0,
+   "DamageAmountPerCritStep": 0.0,
+   "MaxDamageFromCrit": 0.0
+  },
+  "calcs": {
+   "MaxAttackSpeedCalc": {
+    "tooltipOnly": true,
+    "mFormulaParts": [
+     {
+      "mPart1": {
+       "mDataValue": "AttackSpeedPerStack",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      "mPart2": {
+       "mDataValue": "MaxStacks",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      "__type": "ProductOfSubPartsCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "TotalMagicPen": {
+    "mMultiplier": {
+     "mDataValue": "MythicMagicPen",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "epicness": 5,
+      "__type": "ByItemEpicnessCountCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "TotalArmorPen": {
+    "mMultiplier": {
+     "mDataValue": "MythicArmorPen",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "epicness": 5,
+      "__type": "ByItemEpicnessCountCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "{592c02e8}": {
+    "DamageType": 1,
+    "mFormulaParts": [
+     {
+      "mDataValue": "OnHitDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3124.png"
+ },
+ {
+  "id": 3128,
+  "name": "デスファイア グラスプ",
+  "nameEn": "Deathfire Grasp",
+  "kind": "legendary",
+  "price": 850,
+  "total": 2900,
+  "from": [
+   1058,
+   3108
+  ],
+  "stats": {
+   "ap": 120.0,
+   "ah": 10.0
+  },
+  "values": {
+   "DamageAmp": 0.15,
+   "MaxHealthDamage": 0.15,
+   "Cooldown": 90.0,
+   "Duration": 4.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3128.png"
+ },
+ {
+  "id": 3131,
+  "name": "天帝の剣",
+  "nameEn": "Sword of the Divine",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2300,
+  "from": [
+   3134,
+   1042,
+   1042
+  ],
+  "stats": {
+   "ad": 30.0,
+   "as": 0.25,
+   "lethality": 18.0
+  },
+  "values": {
+   "LethalityAmount": 18.0,
+   "Cooldown": 90.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3131.png"
+ },
+ {
+  "id": 3133,
+  "name": "コールフィールド ウォーハンマー",
+  "nameEn": "Caulfield's Warhammer",
+  "kind": "component",
+  "price": 100,
+  "total": 1050,
+  "from": [
+   1036,
+   2022,
+   1036
+  ],
+  "stats": {
+   "ad": 20.0,
+   "ah": 10.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3133.png"
+ },
+ {
+  "id": 3134,
+  "name": "セレイテッド ダーク",
+  "nameEn": "Serrated Dirk",
+  "kind": "component",
+  "price": 300,
+  "total": 1000,
+  "from": [
+   1036,
+   1036
+  ],
+  "stats": {
+   "ad": 20.0,
+   "lethality": 10.0
+  },
+  "values": {
+   "LethalityAmount": 10.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3134.png"
+ },
+ {
+  "id": 3135,
+  "name": "ヴォイド スタッフ",
+  "nameEn": "Void Staff",
+  "kind": "legendary",
+  "price": 1050,
+  "total": 3000,
+  "from": [
+   4630,
+   1026
+  ],
+  "stats": {
+   "ap": 95.0,
+   "magicPenPct": 0.4
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default",
+   "VoidPen"
+  ],
+  "icon": "data/icons/items/3135.png"
+ },
+ {
+  "id": 3137,
+  "name": "クリプトブルーム",
+  "nameEn": "Cryptbloom",
+  "kind": "legendary",
+  "price": 200,
+  "total": 3000,
+  "from": [
+   4630,
+   3108,
+   3108
+  ],
+  "stats": {
+   "ap": 75.0,
+   "magicPenPct": 0.3,
+   "ah": 20.0
+  },
+  "values": {
+   "BaseHeal": 100.0,
+   "HealAPRatio": 0.2,
+   "ItemCooldown": 60.0,
+   "TakedownWindow": 3.0,
+   "Cooldown": 60.0
+  },
+  "calcs": {
+   "TotalHealAmount": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseHeal",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "HealAPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "VoidPen"
+  ],
+  "icon": "data/icons/items/3137.png"
+ },
+ {
+  "id": 3139,
+  "name": "マーキュリアル シミター",
+  "nameEn": "Mercurial Scimitar",
+  "kind": "legendary",
+  "price": 125,
+  "total": 3200,
+  "from": [
+   3140,
+   1037,
+   1053
+  ],
+  "stats": {
+   "ad": 50.0,
+   "mr": 35.0,
+   "lifesteal": 0.1
+  },
+  "values": {
+   "Cooldown": 90.0,
+   "MSDuration": 2.0,
+   "MoveSpeed": 0.5
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Quicksilver"
+  ],
+  "icon": "data/icons/items/3139.png"
+ },
+ {
+  "id": 3140,
+  "name": "クイックシルバー サッシュ",
+  "nameEn": "Quicksilver Sash",
+  "kind": "component",
+  "price": 900,
+  "total": 1300,
+  "from": [
+   1033
+  ],
+  "stats": {
+   "mr": 30.0
+  },
+  "values": {
+   "Cooldown": 90.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Quicksilver"
+  ],
+  "icon": "data/icons/items/3140.png"
+ },
+ {
+  "id": 3142,
+  "name": "妖夢の霊剣",
+  "nameEn": "Youmuu's Ghostblade",
+  "kind": "legendary",
+  "price": 675,
+  "total": 2800,
+  "from": [
+   3134,
+   6690,
+   1036
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 18.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "LethalityAmount": 18.0,
+   "CombatTimer": 3.0,
+   "Cooldown": 45.0,
+   "MeleeItemCalcValueB": 20.0,
+   "RangedItemCalcValueB": 15.0,
+   "DurationNDV": 6.0,
+   "OOCMSndv": 20.0,
+   "BaseOOCMS": 20.0
+  },
+  "calcs": {
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "Duration": {
+    "mFormulaParts": [
+     {
+      "mNumber": 6.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.6669999957084656,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "OOCMS": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "{74ac7847}",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3142.png"
+ },
+ {
+  "id": 3143,
+  "name": "ランデュイン オーメン",
+  "nameEn": "Randuin's Omen",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2700,
+  "from": [
+   3082,
+   1011
+  ],
+  "stats": {
+   "hp": 350.0,
+   "armor": 75.0
+  },
+  "values": {
+   "PercentCritDamageReduction": 0.3,
+   "SlowAmount": 0.7,
+   "SlowDuration": 2.0,
+   "Radius": 500.0,
+   "Cooldown": 90.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3143.png"
+ },
+ {
+  "id": 3144,
+  "name": "偵察兵のパチンコ",
+  "nameEn": "Scout's Slingshot",
+  "kind": "component",
+  "price": 100,
+  "total": 600,
+  "from": [
+   1042,
+   1042
+  ],
+  "stats": {
+   "as": 0.2
+  },
+  "values": {
+   "Cooldown": 40.0
+  },
+  "calcs": {
+   "DamageAmount": {
+    "mFormulaParts": [
+     {
+      "mNumber": 40.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3144.png"
+ },
+ {
+  "id": 3145,
+  "name": "ヘクステック オルタネーター",
+  "nameEn": "Hextech Alternator",
+  "kind": "component",
+  "price": 300,
+  "total": 1100,
+  "from": [
+   1052,
+   1052
+  ],
+  "stats": {
+   "ap": 45.0
+  },
+  "values": {
+   "Cooldown": 40.0
+  },
+  "calcs": {
+   "DamageAmount": {
+    "mFormulaParts": [
+     {
+      "mNumber": 65.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3145.png"
+ },
+ {
+  "id": 3146,
+  "name": "ヘクステック ガンブレード",
+  "nameEn": "Hextech Gunblade",
+  "kind": "legendary",
+  "price": 600,
+  "total": 3000,
+  "from": [
+   1053,
+   3145,
+   1052
+  ],
+  "stats": {
+   "ap": 80.0,
+   "ad": 40.0,
+   "omnivamp": 0.1
+  },
+  "values": {
+   "SlowAmount": 0.25,
+   "SlowDuration": 1.5,
+   "Cooldown": 60.0
+  },
+  "calcs": {
+   "ActiveDamage": {
+    "mFormulaParts": [
+     {
+      "mStartValue": 175.0,
+      "mEndValue": 253.0,
+      "__type": "ByCharLevelInterpolationCalculationPart"
+     },
+     {
+      "mCoefficient": 0.30000001192092896,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3146.png"
+ },
+ {
+  "id": 3147,
+  "name": "悲愴な仮面",
+  "nameEn": "Haunting Guise",
+  "kind": "component",
+  "price": 500,
+  "total": 1300,
+  "from": [
+   1052,
+   1028
+  ],
+  "stats": {
+   "ap": 30.0,
+   "hp": 200.0
+  },
+  "values": {
+   "BuffCounterDuration": 3.0,
+   "SecondsInCombat": 3.0,
+   "DamageIncreasePerSecond": 0.02,
+   "DamageIncreaseMax": 0.06
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3147.png"
+ },
+ {
+  "id": 3152,
+  "name": "ヘクステック ロケットベルト",
+  "nameEn": "Hextech Rocketbelt",
+  "kind": "legendary",
+  "price": 350,
+  "total": 2650,
+  "from": [
+   3145,
+   3067,
+   1028
+  ],
+  "stats": {
+   "ap": 60.0,
+   "hp": 350.0,
+   "ah": 10.0
+  },
+  "values": {
+   "Cooldown": 50.0,
+   "BaseDamage": 135.0,
+   "APRatio": 0.15
+  },
+  "calcs": {
+   "FireboltDamage": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3152.png"
+ },
+ {
+  "id": 3153,
+  "name": "ルインドキング ブレード",
+  "nameEn": "Blade of The Ruined King",
+  "kind": "legendary",
+  "price": 725,
+  "total": 3200,
+  "from": [
+   1053,
+   1043,
+   1037
+  ],
+  "stats": {
+   "ad": 40.0,
+   "as": 0.25,
+   "lifesteal": 0.1
+  },
+  "values": {
+   "MoveSpeedMod": -0.3,
+   "MoveSpeedDuration": 1.0,
+   "Cooldown": 15.0,
+   "RangedValue": 0.06,
+   "MeleeValue": 0.09,
+   "MonsterDamageCap": 100.0,
+   "AttackCounterDuration": 6.0,
+   "RangedMoveSpeedMod": -0.15
+  },
+  "calcs": {
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "SiphonDamage": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 40.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 10,
+        "mBonusPerLevelAtAndAfter": 7.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "MeleeValue",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "RangedValue",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{c0b34d7a}": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "MoveSpeedMod",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{fe7dca43}": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "RangedMoveSpeedMod",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValueB": {
+    "mMultiplier": {
+     "mNumber": -1.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "mDataValue": "MoveSpeedMod",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValueB": {
+    "mMultiplier": {
+     "mNumber": -1.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mFormulaParts": [
+     {
+      "mDataValue": "RangedMoveSpeedMod",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "{d96e60e3}": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "MeleeValue",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{42565e68}": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "RangedValue",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{79b6144b}": {
+    "mDefaultGameCalculation": "{d96e60e3}",
+    "mConditionalGameCalculation": "{42565e68}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{405deeb1}": {
+    "mMultiplier": {
+     "mSpellCalculationKey": "{79b6144b}",
+     "__type": "{f3cbe7b2}"
+    },
+    "DamageType": 0,
+    "mFormulaParts": [
+     {
+      "{a8cb9c14}": true,
+      "mStat": 13,
+      "mCoefficient": 1.0,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3153.png"
+ },
+ {
+  "id": 3155,
+  "name": "ヘクスドリンカー",
+  "nameEn": "Hexdrinker",
+  "kind": "component",
+  "price": 200,
+  "total": 1300,
+  "from": [
+   1036,
+   1033,
+   1036
+  ],
+  "stats": {
+   "ad": 25.0,
+   "mr": 25.0
+  },
+  "values": {
+   "LowHealthThreshold": 0.3,
+   "ShieldLifetime": 2.5,
+   "Cooldown": 90.0
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStartValue": 110.0,
+      "mEndValue": 280.0,
+      "__type": "ByCharLevelInterpolationCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mMultiplier": {
+     "mNumber": 0.75,
+     "__type": "NumberCalculationPart"
+    },
+    "mModifiedGameCalculation": "MeleeItemCalcValue",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default",
+   "LifelineItems"
+  ],
+  "icon": "data/icons/items/3155.png"
+ },
+ {
+  "id": 3156,
+  "name": "マルモティウスの胃袋",
+  "nameEn": "Maw of Malmortius",
+  "kind": "legendary",
+  "price": 750,
+  "total": 3100,
+  "from": [
+   3155,
+   3133
+  ],
+  "stats": {
+   "ad": 60.0,
+   "ah": 15.0,
+   "mr": 40.0
+  },
+  "values": {
+   "ShieldSize": 200.0,
+   "LowHealthThreshold": 0.3,
+   "ShieldDuration": 3.0,
+   "ShieldADScaling": 1.5,
+   "BuffDuration": 5.0,
+   "BuffExtension": 3.0,
+   "BuffVamp": 0.1,
+   "RangedShieldMod": 0.75,
+   "Cooldown": 90.0
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "ShieldSize",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 2,
+      "mStatFormula": 2,
+      "mDataValue": "ShieldADScaling",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mMultiplier": {
+     "mDataValue": "RangedShieldMod",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "MeleeItemCalcValue",
+    "__type": "GameCalculationModified"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "LifelineItems"
+  ],
+  "icon": "data/icons/items/3156.png"
+ },
+ {
+  "id": 3157,
+  "name": "ゾーニャの砂時計",
+  "nameEn": "Zhonya's Hourglass",
+  "kind": "legendary",
+  "price": 450,
+  "total": 3250,
+  "from": [
+   1058,
+   2420
+  ],
+  "stats": {
+   "ap": 105.0,
+   "armor": 50.0
+  },
+  "values": {
+   "Cooldown": 120.0,
+   "Duration": 2.5
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "BuildsFromStopwatchGroup"
+  ],
+  "icon": "data/icons/items/3157.png"
+ },
+ {
+  "id": 3158,
+  "name": "アイオニア ブーツ",
+  "nameEn": "Ionian Boots of Lucidity",
+  "kind": "boots",
+  "price": 350,
+  "total": 900,
+  "from": [
+   1001,
+   2022
+  ],
+  "stats": {
+   "ah": 10.0,
+   "ms": 45.0
+  },
+  "values": {
+   "SummonerHaste": 10.0,
+   "FeatsHaste": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "Boots",
+   "BootsWithoutActives"
+  ],
+  "icon": "data/icons/items/3158.png"
+ },
+ {
+  "id": 3161,
+  "name": "ショウジンの矛",
+  "nameEn": "Spear of Shojin",
+  "kind": "legendary",
+  "price": 675,
+  "total": 3100,
+  "from": [
+   1037,
+   2021,
+   1028
+  ],
+  "stats": {
+   "ad": 45.0,
+   "hp": 450.0
+  },
+  "values": {
+   "SpellDamageIncrease": 0.03,
+   "AHBase": 25.0,
+   "StackDuration": 6.0,
+   "StackCount": 4.0,
+   "RangedMod": 0.5,
+   "TooltipValue": 3.0,
+   "CastIDLockout": 1.0
+  },
+  "calcs": {
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "TooltipValue",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mMultiplier": {
+     "mDataValue": "RangedMod",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "MeleeItemCalcValue",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3161.png"
+ },
+ {
+  "id": 3165,
+  "name": "モレロノミコン",
+  "nameEn": "Morellonomicon",
+  "kind": "legendary",
+  "price": 400,
+  "total": 2850,
+  "from": [
+   3916,
+   1026,
+   3067
+  ],
+  "stats": {
+   "ap": 75.0,
+   "hp": 350.0,
+   "ah": 15.0
+  },
+  "values": {
+   "GrievousAmount": 0.4,
+   "GrievousDuration": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3165.png"
+ },
+ {
+  "id": 3179,
+  "name": "アンブラル グレイブ",
+  "nameEn": "Umbral Glaive",
+  "kind": "legendary",
+  "price": 750,
+  "total": 2800,
+  "from": [
+   3134,
+   3133
+  ],
+  "stats": {
+   "ad": 60.0,
+   "lethality": 18.0,
+   "ah": 15.0
+  },
+  "values": {
+   "LethalityAmount": 18.0,
+   "MeleeDamage": 3.0,
+   "RangedDamage": 2.0,
+   "Cooldown": 90.0,
+   "OutOfVisionDuration": 1.0,
+   "AttackReadyDuration": 4.0
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "MeleeDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "RangedDamage",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ProcDamage": {
+    "mFormulaParts": [
+     {
+      "mNumber": 50.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 29,
+      "mCoefficient": 1.5,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "TotalWardDamage": {
+    "mFormulaParts": [
+     {
+      "mNumber": 3.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.6669999957084656,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3179.png"
+ },
+ {
+  "id": 3181,
+  "name": "ハルブレイカー",
+  "nameEn": "Hullbreaker",
+  "kind": "legendary",
+  "price": 175,
+  "total": 3000,
+  "from": [
+   2021,
+   3066,
+   1037
+  ],
+  "stats": {
+   "ad": 40.0,
+   "hp": 500.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "SkipperADRatio": 1.2,
+   "SkipperADRatioVSStructures": 3.0,
+   "MaxStackDamageHPRatio": 0.05,
+   "MaxStackDamageVSStructuresHPRatio": 0.1,
+   "SkipperStackDuration": 10.0,
+   "RangedSkipperADRatio": 0.7,
+   "RangedSkipperADRatioVSStructures": 2.0
+  },
+  "calcs": {
+   "MaxStackDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "SkipperADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 12,
+      "mDataValue": "MaxStackDamageHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.699999988079071,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "MaxStackDamageVSStructures": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "SkipperADRatioVSStructures",
+      "__type": "StatByNamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 12,
+      "mDataValue": "MaxStackDamageVSStructuresHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.699999988079071,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "BonusMinionResists": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 70.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 9,
+        "mBonusPerLevelAtAndAfter": 6.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default",
+   "DisabledOnFIRSTBLOODMode"
+  ],
+  "icon": "data/icons/items/3181.png"
+ },
+ {
+  "id": 3190,
+  "name": "ソラリのロケット",
+  "nameEn": "Locket of the Iron Solari",
+  "kind": "legendary",
+  "price": 700,
+  "total": 2200,
+  "from": [
+   3067,
+   1029,
+   1033
+  ],
+  "stats": {
+   "hp": 200.0,
+   "armor": 30.0,
+   "mr": 30.0,
+   "ah": 10.0
+  },
+  "values": {
+   "ShieldDuration": 2.5,
+   "DiminishedEffectMulitplier": 0.25,
+   "DiminishedTimer": 20.0,
+   "Cooldown": 90.0,
+   "ShieldRange": 850.0,
+   "ShieldMinTOOLTIP": 290.0,
+   "ShieldMaxTOOLTIP": 360.0
+  },
+  "calcs": {
+   "ShieldAmount": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 290.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 9,
+        "mBonusPerLevelAtAndAfter": 7.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3190.png"
+ },
+ {
+  "id": 3211,
+  "name": "スペクター カウル",
+  "nameEn": "Spectre's Cowl",
+  "kind": "component",
+  "price": 150,
+  "total": 1250,
+  "from": [
+   1028,
+   1033,
+   1006
+  ],
+  "stats": {
+   "hp": 200.0,
+   "mr": 35.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "HealthRegenPassive": 0.0,
+   "HealthRegenDuration": 10.0,
+   "DamageToRegenDurationRatio": 0.333
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3211.png"
+ },
+ {
+  "id": 3222,
+  "name": "ミカエルの祝福",
+  "nameEn": "Mikael's Blessing",
+  "kind": "legendary",
+  "price": 900,
+  "total": 2300,
+  "from": [
+   3067,
+   3114
+  ],
+  "stats": {
+   "hp": 250.0,
+   "manaRegenPct": 1.0,
+   "hsp": 0.12,
+   "ah": 15.0
+  },
+  "values": {
+   "CleanseCooldown": 120.0,
+   "HealAmountMin": 100.0,
+   "HealAmountMax": 250.0,
+   "Cooldown": 120.0
+  },
+  "calcs": {
+   "AmountToHeal": {
+    "mFormulaParts": [
+     {
+      "mSubparts": [
+       {
+        "mDataValue": "HealAmountMin",
+        "__type": "NamedDataValueCalculationPart"
+       },
+       {
+        "mPart1": {
+         "mEndValue": 1.0,
+         "__type": "ByCharLevelInterpolationCalculationPart"
+        },
+        "mPart2": {
+         "mSubparts": [
+          {
+           "mSubparts": [
+            {
+             "mPart1": {
+              "mDataValue": "HealAmountMin",
+              "__type": "NamedDataValueCalculationPart"
+             },
+             "mPart2": {
+              "mNumber": -1.0,
+              "__type": "NumberCalculationPart"
+             },
+             "__type": "ProductOfSubPartsCalculationPart"
+            },
+            {
+             "mDataValue": "HealAmountMax",
+             "__type": "NamedDataValueCalculationPart"
+            }
+           ],
+           "__type": "SumOfSubPartsCalculationPart"
+          }
+         ],
+         "__type": "SumOfSubPartsCalculationPart"
+        },
+        "__type": "ProductOfSubPartsCalculationPart"
+       }
+      ],
+      "__type": "SumOfSubPartsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3222.png"
+ },
+ {
+  "id": 3302,
+  "name": "テルミヌス",
+  "nameEn": "Terminus",
+  "kind": "legendary",
+  "price": 1100,
+  "total": 3000,
+  "from": [
+   3051,
+   1043
+  ],
+  "stats": {
+   "ad": 30.0,
+   "as": 0.35
+  },
+  "values": {
+   "BuffDuration": 5.0,
+   "DebuffDuration": 5.0,
+   "PenMax": 0.3,
+   "PenPerHit": 0.1
+  },
+  "calcs": {
+   "ARMRPerHitScaling": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 6.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 11,
+        "mAdditionalBonusAtThisLevel": 1.0,
+        "__type": "Breakpoint"
+       },
+       {
+        "mLevel": 14,
+        "mAdditionalBonusAtThisLevel": 1.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ARMRMaxScaling": {
+    "mMultiplier": {
+     "mNumber": 3.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mModifiedGameCalculation": "ARMRPerHitScaling",
+    "__type": "GameCalculationModified"
+   },
+   "{592c02e8}": {
+    "DamageType": 1,
+    "mFormulaParts": [
+     {
+      "mSpellCalculationKey": "OnHitDamage",
+      "__type": "{f3cbe7b2}"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "OnHitDamage": {
+    "mFormulaParts": [
+     {
+      "mNumber": 30.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 2,
+      "mStatFormula": 2,
+      "mCoefficient": 0.10000000149011612,
+      "__type": "StatByCoefficientCalculationPart"
+     },
+     {
+      "mCoefficient": 0.10000000149011612,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "LastWhisper",
+   "VoidPen"
+  ],
+  "icon": "data/icons/items/3302.png"
+ },
+ {
+  "id": 3504,
+  "name": "アーデント センサー",
+  "nameEn": "Ardent Censer",
+  "kind": "legendary",
+  "price": 700,
+  "total": 2200,
+  "from": [
+   3113,
+   3114
+  ],
+  "stats": {
+   "ap": 45.0,
+   "hsp": 0.1,
+   "manaRegenPct": 1.25,
+   "msPct": 0.04
+  },
+  "values": {
+   "AttackSpeedMin": 0.25,
+   "Duration": 6.0,
+   "OnHitMin": 20.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3504.png"
+ },
+ {
+  "id": 3508,
+  "name": "エッセンス リーバー",
+  "nameEn": "Essence Reaver",
+  "kind": "legendary",
+  "price": 500,
+  "total": 3050,
+  "from": [
+   3057,
+   3133,
+   1018
+  ],
+  "stats": {
+   "ad": 50.0,
+   "ah": 20.0,
+   "crit": 0.25
+  },
+  "values": {
+   "FlatManaRefund": 15.0,
+   "ManaRefundRatio": 0.15,
+   "BaseADRatio": 1.25,
+   "CritChanceMultiplier": 50.0,
+   "SpellbladeCooldown": 1.5,
+   "Cooldown": 1.5
+  },
+  "calcs": {
+   "TotalManaRefund": {
+    "mMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "mExpandedTooltipCalculationDisplay": 0,
+    "mModifiedGameCalculation": "SpellbladeDamage",
+    "__type": "GameCalculationModified"
+   },
+   "SpellbladeDamage": {
+    "mExpandedTooltipCalculationDisplay": 0,
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "BaseADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 8,
+      "mDataValue": "CritChanceMultiplier",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3508.png"
+ },
+ {
+  "id": 3742,
+  "name": "デッド マン プレート",
+  "nameEn": "Dead Man's Plate",
+  "kind": "legendary",
+  "price": 900,
+  "total": 2900,
+  "from": [
+   3066,
+   1028,
+   1031
+  ],
+  "stats": {
+   "hp": 350.0,
+   "armor": 55.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "MaxMovementSpeed": 20.0,
+   "MaxStacks": 100.0,
+   "BonusDamagePerStack": 0.4,
+   "MaxStackSlowAmount": 0.0,
+   "MaxStackSlowDuration": 0.0,
+   "MaxStacksADRatio": 1.0,
+   "DurationToMaxStack": 4.0,
+   "SlowResistTooltip": 0.15
+  },
+  "calcs": {
+   "MaxDamageCalc": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "MaxStacksADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     },
+     {
+      "mPart1": {
+       "mDataValue": "BonusDamagePerStack",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      "mPart2": {
+       "mNumber": 100.0,
+       "__type": "NumberCalculationPart"
+      },
+      "__type": "ProductOfSubPartsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3742.png"
+ },
+ {
+  "id": 3748,
+  "name": "タイタン ハイドラ",
+  "nameEn": "Titanic Hydra",
+  "kind": "legendary",
+  "price": 50,
+  "total": 3300,
+  "from": [
+   3077,
+   2021,
+   1011
+  ],
+  "stats": {
+   "ad": 40.0,
+   "hp": 600.0
+  },
+  "values": {
+   "PrimaryTargetHPRatio": 0.01,
+   "SplashHPRatio": 0.03,
+   "RangedEffectiveness": 0.5,
+   "ActivePrimaryTargetHPRatio": 0.04,
+   "ActiveSplashHPRatio": 0.09,
+   "Cooldown": 10.0,
+   "MaxProcPerAuto": 10.0
+  },
+  "calcs": {
+   "CalcValueB": {
+    "mSimpleTooltipCalculationDisplay": 6,
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "SplashHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedEffectiveness",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "CalcValue": {
+    "mSimpleTooltipCalculationDisplay": 6,
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "PrimaryTargetHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedEffectiveness",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "CalcValueC": {
+    "mSimpleTooltipCalculationDisplay": 6,
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "ActivePrimaryTargetHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedEffectiveness",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "CalcValueD": {
+    "mSimpleTooltipCalculationDisplay": 6,
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mDataValue": "ActiveSplashHPRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedEffectiveness",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "OnHitDamageCalc": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mCoefficient": 0.009999999776482582,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "ConeDamageCalc": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mCoefficient": 0.029999999329447746,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default",
+   "CleaveItems"
+  ],
+  "icon": "data/icons/items/3748.png"
+ },
+ {
+  "id": 3801,
+  "name": "クリスタル ブレーサー",
+  "nameEn": "Crystalline Bracer",
+  "kind": "component",
+  "price": 100,
+  "total": 800,
+  "from": [
+   1028,
+   1006
+  ],
+  "stats": {
+   "hp": 200.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3801.png"
+ },
+ {
+  "id": 3802,
+  "name": "ロスト チャプター",
+  "nameEn": "Lost Chapter",
+  "kind": "component",
+  "price": 250,
+  "total": 1200,
+  "from": [
+   1052,
+   1027,
+   2022
+  ],
+  "stats": {
+   "ap": 40.0,
+   "mana": 300.0,
+   "ah": 10.0
+  },
+  "values": {
+   "ManaRestorePercent": 0.2,
+   "RestorationDuration": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "MythicItems"
+  ],
+  "icon": "data/icons/items/3802.png"
+ },
+ {
+  "id": 3803,
+  "name": "久遠のカタリスト",
+  "nameEn": "Catalyst of Aeons",
+  "kind": "component",
+  "price": 200,
+  "total": 1300,
+  "from": [
+   1028,
+   1028,
+   1027
+  ],
+  "stats": {
+   "hp": 300.0,
+   "mana": 375.0
+  },
+  "values": {
+   "EternityManaRestore": 0.1,
+   "EternityHealthRestore": 0.25,
+   "EternityMaxHealPerCast": 20.0,
+   "EternityCDPerCast": 1.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "EternityItems"
+  ],
+  "icon": "data/icons/items/3803.png"
+ },
+ {
+  "id": 3814,
+  "name": "ナイト エッジ",
+  "nameEn": "Edge of Night",
+  "kind": "legendary",
+  "price": 850,
+  "total": 3000,
+  "from": [
+   3134,
+   2021
+  ],
+  "stats": {
+   "ad": 50.0,
+   "lethality": 15.0,
+   "hp": 250.0
+  },
+  "values": {
+   "LethalityAmount": 15.0,
+   "Cooldown": 40.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3814.png"
+ },
+ {
+  "id": 3916,
+  "name": "忘却のオーブ",
+  "nameEn": "Oblivion Orb",
+  "kind": "component",
+  "price": 400,
+  "total": 800,
+  "from": [
+   1052
+  ],
+  "stats": {
+   "ap": 25.0
+  },
+  "values": {
+   "GrievousAmount": 0.4,
+   "GrievousDuration": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/3916.png"
+ },
+ {
+  "id": 4003,
+  "name": "ライフライン",
+  "nameEn": "Lifeline",
+  "kind": "component",
+  "price": 475,
+  "total": 1600,
+  "from": [
+   6690,
+   1036
+  ],
+  "stats": {
+   "ad": 25.0,
+   "lethality": 5.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "Duration": 4.0,
+   "Cooldown": 45.0,
+   "LethalityAmount": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4003.png"
+ },
+ {
+  "id": 4004,
+  "name": "スペクトラル カトラス",
+  "nameEn": "Spectral Cutlass",
+  "kind": "legendary",
+  "price": 200,
+  "total": 2800,
+  "from": [
+   4003,
+   3134
+  ],
+  "stats": {
+   "ad": 50.0,
+   "lethality": 15.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "Duration": 4.0,
+   "Cooldown": 45.0,
+   "LethalityAmount": 15.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4004.png"
+ },
+ {
+  "id": 4005,
+  "name": "帝国の指令",
+  "nameEn": "Imperial Mandate",
+  "kind": "legendary",
+  "price": 700,
+  "total": 2400,
+  "from": [
+   1052,
+   4642,
+   1052
+  ],
+  "stats": {
+   "ap": 60.0,
+   "ah": 15.0,
+   "manaRegenPct": 1.5
+  },
+  "values": {
+   "DamageAmp": 0.07,
+   "DamageAmpDuration": 4.0,
+   "ImmobilizingAbilityAH": 20.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4005.png"
+ },
+ {
+  "id": 4401,
+  "name": "自然の力",
+  "nameEn": "Force of Nature",
+  "kind": "legendary",
+  "price": 750,
+  "total": 2800,
+  "from": [
+   1057,
+   1028,
+   3066
+  ],
+  "stats": {
+   "hp": 400.0,
+   "mr": 55.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "BuffDuration": 7.0,
+   "MoveSpeed": 0.06,
+   "MaxStacks": 8.0,
+   "ImmobilizeStacks": 2.0,
+   "DamageReduction": 0.0,
+   "StackRefreshTimer": 1.0,
+   "BonusMagicResist": 70.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4401.png"
+ },
+ {
+  "id": 4402,
+  "name": "心身統御のペンダント",
+  "nameEn": "Innervating Locket",
+  "kind": "legendary",
+  "price": 600,
+  "total": 2950,
+  "from": [
+   3803,
+   3133
+  ],
+  "stats": {
+   "ad": 30.0,
+   "hp": 400.0,
+   "mana": 300.0,
+   "ah": 10.0
+  },
+  "values": {
+   "EternityManaRestore": 0.15,
+   "EternityHealthRestore": 0.25,
+   "EternityMaxHealPerCast": 20.0,
+   "EternityCDPerCast": 1.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "EternityItems"
+  ],
+  "icon": "data/icons/items/4402.png"
+ },
+ {
+  "id": 4628,
+  "name": "ホライゾン フォーカス",
+  "nameEn": "Horizon Focus",
+  "kind": "legendary",
+  "price": 600,
+  "total": 2700,
+  "from": [
+   3108,
+   3108,
+   1052
+  ],
+  "stats": {
+   "ap": 75.0,
+   "ah": 25.0
+  },
+  "values": {
+   "BuffDuration": 6.0,
+   "SnipeRange": 600.0,
+   "ItemCooldown": 30.0,
+   "VisionRadius": 1400.0,
+   "VisionDuration": 2.0,
+   "SecondaryBuffDuration": 3.0,
+   "Cooldown": 30.0,
+   "DamageAmp": 0.1
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4628.png"
+ },
+ {
+  "id": 4629,
+  "name": "コズミック ドライブ",
+  "nameEn": "Cosmic Drive",
+  "kind": "legendary",
+  "price": 450,
+  "total": 3000,
+  "from": [
+   3067,
+   3113,
+   3108
+  ],
+  "stats": {
+   "ap": 70.0,
+   "hp": 350.0,
+   "ah": 25.0,
+   "msPct": 0.04
+  },
+  "values": {
+   "StackDuration": 4.0,
+   "MaxStacks": 3.0,
+   "MovespeedToGrant": 40.0,
+   "MaxMovespeedTooltip": 0.15,
+   "ItemCooldown": 10.0
+  },
+  "calcs": {
+   "MoveSpeedAmount": {
+    "mFormulaParts": [
+     {
+      "mNumber": 20.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4629.png"
+ },
+ {
+  "id": 4630,
+  "name": "枯死の宝石",
+  "nameEn": "Blighting Jewel",
+  "kind": "component",
+  "price": 700,
+  "total": 1100,
+  "from": [
+   1052
+  ],
+  "stats": {
+   "ap": 25.0,
+   "magicPenPct": 0.13
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default",
+   "VoidPen"
+  ],
+  "icon": "data/icons/items/4630.png"
+ },
+ {
+  "id": 4632,
+  "name": "ヴァーダント バリア",
+  "nameEn": "Verdant Barrier",
+  "kind": "component",
+  "price": 400,
+  "total": 1600,
+  "from": [
+   1052,
+   1033,
+   1052
+  ],
+  "stats": {
+   "ap": 40.0,
+   "mr": 25.0
+  },
+  "values": {
+   "MagicResistPerStack": 0.3,
+   "Period": 60.0,
+   "MaxMR": 9.0,
+   "CooldownReductionAmount": 0.05,
+   "SpellShieldCooldown": 60.0,
+   "Cooldown": 60.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4632.png"
+ },
+ {
+  "id": 4633,
+  "name": "リフトメーカー",
+  "nameEn": "Riftmaker",
+  "kind": "legendary",
+  "price": 950,
+  "total": 3100,
+  "from": [
+   3147,
+   3108
+  ],
+  "stats": {
+   "ap": 70.0,
+   "hp": 350.0,
+   "ah": 15.0
+  },
+  "values": {
+   "SecondsInCombat": 4.0,
+   "EternityDamageIncreasePerSecond": 0.02,
+   "EternityDamageIncreaseMax": 0.08,
+   "BuffCounterDuration": 4.0,
+   "HealthToAPConversionPercent": 0.02,
+   "MaxAPMultiplier": 0.05,
+   "VampAmountMelee": 0.1,
+   "VampAmountRanged": 0.06
+  },
+  "calcs": {
+   "{1247259a}": {
+    "mFormulaParts": [
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mDataValue": "HealthToAPConversionPercent",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "VampAmountMelee",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "VampAmountRanged",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4633.png"
+ },
+ {
+  "id": 4638,
+  "name": "ウォッチフル ワードストーン",
+  "nameEn": "Watchful Wardstone",
+  "kind": "basic",
+  "price": 1100,
+  "total": 1100,
+  "from": [],
+  "stats": {
+   "hp": 150.0,
+   "ah": 10.0,
+   "armor": 10.0,
+   "mr": 15.0
+  },
+  "values": {
+   "MaxJammerCharges": 3.0,
+   "NewWardMax": 3.0,
+   "WardIncrease": 0.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "ControlWardItems"
+  ],
+  "icon": "data/icons/items/4638.png"
+ },
+ {
+  "id": 4642,
+  "name": "バンドルグラスの鏡",
+  "nameEn": "Bandleglass Mirror",
+  "kind": "component",
+  "price": 50,
+  "total": 900,
+  "from": [
+   1004,
+   1052,
+   2022
+  ],
+  "stats": {
+   "ap": 20.0,
+   "manaRegenPct": 1.0,
+   "ah": 10.0
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4642.png"
+ },
+ {
+  "id": 4643,
+  "name": "ビジラント ワードストーン",
+  "nameEn": "Vigilant Wardstone",
+  "kind": "legendary",
+  "price": 1200,
+  "total": 2300,
+  "from": [
+   4638
+  ],
+  "stats": {
+   "hp": 250.0,
+   "ah": 20.0,
+   "armor": 25.0,
+   "mr": 30.0
+  },
+  "values": {
+   "MaxJammerCharges": 3.0,
+   "WardIncrease": 1.0,
+   "NewWardMax": 4.0,
+   "BonusStatMod": 0.2,
+   "BaseWardMax": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "ControlWardItems"
+  ],
+  "icon": "data/icons/items/4643.png"
+ },
+ {
+  "id": 4645,
+  "name": "シャドウフレイム",
+  "nameEn": "Shadowflame",
+  "kind": "legendary",
+  "price": 900,
+  "total": 3200,
+  "from": [
+   3145,
+   1058
+  ],
+  "stats": {
+   "ap": 110.0,
+   "magicPen": 15.0
+  },
+  "values": {
+   "HealthThreshold": 0.4,
+   "SpellItemDamageAmp": 0.2,
+   "DamageOverTimeAmp": 0.2
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4645.png"
+ },
+ {
+  "id": 4646,
+  "name": "ストームサージ",
+  "nameEn": "Stormsurge",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2800,
+  "from": [
+   3145,
+   3113
+  ],
+  "stats": {
+   "ap": 90.0,
+   "magicPen": 15.0,
+   "msPct": 0.06
+  },
+  "values": {
+   "WindowDuration": 2.5,
+   "Cooldown": 30.0,
+   "DelayDuration": 2.0,
+   "GoldReward": 0.0,
+   "APRatio": 0.1,
+   "DamageThreshold": 0.25,
+   "ProcMoveSpeedDuration": 1.5,
+   "ProcMoveSpeedAmount": 0.0,
+   "RangedProcDamageMod": 1.0,
+   "BaseDamage": 125.0
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mMultiplier": {
+     "mDataValue": "RangedProcDamageMod",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "MeleeItemCalcValue",
+    "__type": "GameCalculationModified"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "SquallDamage": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/4646.png"
+ },
+ {
+  "id": 6333,
+  "name": "デス ダンス",
+  "nameEn": "Death's Dance",
+  "kind": "legendary",
+  "price": 275,
+  "total": 3300,
+  "from": [
+   2019,
+   1037,
+   3133
+  ],
+  "stats": {
+   "ad": 60.0,
+   "armor": 50.0,
+   "ah": 15.0
+  },
+  "values": {
+   "BleedDurationWorst": 3.0,
+   "HealDuration": 2.0,
+   "MS": 0.4,
+   "TakedownWindow": 3.0,
+   "BonusADRatio": 0.75
+  },
+  "calcs": {
+   "HealTotal": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 2,
+      "mDataValue": "BonusADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mNumber": 0.30000001192092896,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mNumber": 0.10000000149011612,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "{792cf56b}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6333.png"
+ },
+ {
+  "id": 6609,
+  "name": "ケミパンク チェーンソード",
+  "nameEn": "Chempunk Chainsword",
+  "kind": "legendary",
+  "price": 250,
+  "total": 3000,
+  "from": [
+   3123,
+   1011,
+   3133
+  ],
+  "stats": {
+   "ad": 45.0,
+   "hp": 450.0,
+   "ah": 15.0
+  },
+  "values": {
+   "GrievousAmount": 0.4,
+   "GrievousDuration": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6609.png"
+ },
+ {
+  "id": 6610,
+  "name": "サンダード スカイ",
+  "nameEn": "Sundered Sky",
+  "kind": "legendary",
+  "price": 900,
+  "total": 3100,
+  "from": [
+   2021,
+   3133
+  ],
+  "stats": {
+   "ad": 40.0,
+   "hp": 400.0,
+   "ah": 10.0
+  },
+  "values": {
+   "CritModifier": 0.8,
+   "Cooldown": 10.0,
+   "HealBaseADRatio": 0.9,
+   "MissingHealthHeal": 0.04,
+   "RangedHealMod": 0.5
+  },
+  "calcs": {
+   "{01099b16}": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "HealBaseADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedHealMod",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6610.png"
+ },
+ {
+  "id": 6616,
+  "name": "フロー ウォーター スタッフ",
+  "nameEn": "Staff of Flowing Water",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2250,
+  "from": [
+   3108,
+   3114
+  ],
+  "stats": {
+   "ap": 35.0,
+   "hsp": 0.1,
+   "manaRegenPct": 1.25,
+   "ah": 10.0
+  },
+  "values": {
+   "BuffDuration": 6.0,
+   "APMod": 40.0,
+   "AHMod": 15.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6616.png"
+ },
+ {
+  "id": 6617,
+  "name": "ムーンストーンの再生",
+  "nameEn": "Moonstone Renewer",
+  "kind": "legendary",
+  "price": 500,
+  "total": 2200,
+  "from": [
+   3067,
+   4642
+  ],
+  "stats": {
+   "ap": 25.0,
+   "hp": 200.0,
+   "ah": 20.0,
+   "manaRegenPct": 1.25
+  },
+  "values": {
+   "EffectRange": 800.0,
+   "ChainHeal": 0.3,
+   "ChainShield": 0.35,
+   "SingleHeal": 0.3,
+   "SingleShield": 0.35
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6617.png"
+ },
+ {
+  "id": 6620,
+  "name": "ヘリアの残響",
+  "nameEn": "Echoes of Helia",
+  "kind": "legendary",
+  "price": 500,
+  "total": 2200,
+  "from": [
+   3067,
+   4642
+  ],
+  "stats": {
+   "ap": 35.0,
+   "hp": 200.0,
+   "ah": 20.0,
+   "manaRegenPct": 1.25
+  },
+  "values": {
+   "DamageStorageRate": 0.3,
+   "ChargeToHealConversion": 1.0,
+   "MinimumHealToTrigger": 10.0
+  },
+  "calcs": {
+   "MaxCharges": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 80.0,
+      "mInitialBonusPerLevel": 10.0,
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6620.png"
+ },
+ {
+  "id": 6621,
+  "name": "ドーンコア",
+  "nameEn": "Dawncore",
+  "kind": "legendary",
+  "price": 450,
+  "total": 2500,
+  "from": [
+   1026,
+   3114,
+   3114
+  ],
+  "stats": {
+   "ap": 45.0,
+   "hsp": 0.16,
+   "manaRegenPct": 1.0
+  },
+  "values": {
+   "APPerManaRegen": 15.0,
+   "HSPowerPerManaRegen": 0.02
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6621.png"
+ },
+ {
+  "id": 6631,
+  "name": "ストライドブレイカー",
+  "nameEn": "Stridebreaker",
+  "kind": "legendary",
+  "price": 750,
+  "total": 3300,
+  "from": [
+   3077,
+   3044,
+   1042
+  ],
+  "stats": {
+   "ad": 40.0,
+   "as": 0.25,
+   "hp": 450.0
+  },
+  "values": {
+   "Cooldown": 15.0,
+   "ADRatio": 0.8,
+   "Haste": 0.0,
+   "MSSlow": -0.35,
+   "Duration": 3.0,
+   "FlatMS": 0.0,
+   "CleaveRadius": 450.0,
+   "ActiveMS": 0.35,
+   "PassiveRadius": 350.0,
+   "MoveSpeedMod": 0.0,
+   "MoveSpeedDuration": 2.0,
+   "DecayRate": 0.8,
+   "MaxProcPerAuto": 10.0
+  },
+  "calcs": {
+   "SlashDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mDataValue": "ADRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.4000000059604645,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.20000000298023224,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "CleaveItems"
+  ],
+  "icon": "data/icons/items/6631.png"
+ },
+ {
+  "id": 6653,
+  "name": "ライアンドリーの仮面",
+  "nameEn": "Liandry's Torment",
+  "kind": "legendary",
+  "price": 800,
+  "total": 3000,
+  "from": [
+   3147,
+   2508
+  ],
+  "stats": {
+   "ap": 60.0,
+   "hp": 300.0
+  },
+  "values": {
+   "BurnDuration": 3.0,
+   "BurnPercentHealthDamage": 0.02,
+   "DamageIncreasePerSecond": 0.02,
+   "DamageIncreaseMax": 0.06,
+   "TickFrequency": 0.5,
+   "MonsterDamageCap": 40.0,
+   "MaxDamageHPThreshold": 1250.0,
+   "BuffCounterDuration": 3.0,
+   "MaxStackNumber": 3.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6653.png"
+ },
+ {
+  "id": 6655,
+  "name": "ルーデン エコー",
+  "nameEn": "Luden's Echo",
+  "kind": "legendary",
+  "price": 450,
+  "total": 2750,
+  "from": [
+   3802,
+   3145
+  ],
+  "stats": {
+   "ap": 100.0,
+   "mana": 600.0,
+   "ah": 10.0
+  },
+  "values": {
+   "Cooldown": 12.0,
+   "BaseDamage": 75.0,
+   "APRatio": 0.05,
+   "MaxCharges": 6.0,
+   "RepeatDamageReduction": 0.2,
+   "MissileRange": 650.0
+  },
+  "calcs": {
+   "Damage": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "BaseDamage",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mDataValue": "APRatio",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "SingleTargetMax": {
+    "mMultiplier": {
+     "mNumber": 2.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mModifiedGameCalculation": "Damage",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6655.png"
+ },
+ {
+  "id": 6657,
+  "name": "ロッド オブ エイジス",
+  "nameEn": "Rod of Ages",
+  "kind": "legendary",
+  "price": 450,
+  "total": 2600,
+  "from": [
+   1026,
+   3803
+  ],
+  "stats": {
+   "ap": 45.0,
+   "hp": 350.0,
+   "mana": 500.0
+  },
+  "values": {
+   "HealthPerStack": 10.0,
+   "ManaPerStack": 30.0,
+   "APPerStack": 3.0,
+   "MaxStacks": 10.0,
+   "EternityManaRestore": 0.1,
+   "EternityHealthRestore": 0.25,
+   "EternityMaxHealPerCast": 20.0,
+   "EternityCDPerCast": 1.0,
+   "SecondsPerStack": 60.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "EternityItems"
+  ],
+  "icon": "data/icons/items/6657.png"
+ },
+ {
+  "id": 6660,
+  "name": "バミ シンダー",
+  "nameEn": "Bami's Cinder",
+  "kind": "component",
+  "price": 250,
+  "total": 900,
+  "from": [
+   1028,
+   2022
+  ],
+  "stats": {
+   "hp": 150.0,
+   "ah": 5.0
+  },
+  "values": {
+   "Range": 300.0,
+   "MinionMod": 0.5,
+   "Cooldown": 12.0,
+   "MonsterMod": 1.0,
+   "AuraDuration": 3.0,
+   "TicksPerSecond": 1.0
+  },
+  "calcs": {
+   "DamagePerTick": {
+    "mFormulaParts": [
+     {
+      "mNumber": 15.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "DPS": {
+    "mMultiplier": {
+     "mDataValue": "TicksPerSecond",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "DamagePerTick",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default",
+   "ImmolateItems"
+  ],
+  "icon": "data/icons/items/6660.png"
+ },
+ {
+  "id": 6662,
+  "name": "アイスボーン ガントレット",
+  "nameEn": "Iceborn Gauntlet",
+  "kind": "legendary",
+  "price": 800,
+  "total": 2900,
+  "from": [
+   3057,
+   1028,
+   1031
+  ],
+  "stats": {
+   "hp": 300.0,
+   "armor": 50.0,
+   "ah": 20.0
+  },
+  "values": {
+   "SlowAmount": 0.25,
+   "SlowFieldDuration": 2.0,
+   "AoERadius": 300.0,
+   "MonsterMod": 1.5,
+   "AuraDuration": 3.0,
+   "RangedSlowAmount": 0.125,
+   "SpellbladeMultiplier": 1.5,
+   "SpellbladeCooldown": 1.5,
+   "Cooldown": 1.5
+  },
+  "calcs": {
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "SlowAmount",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "RangedSlowAmount",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   },
+   "SpellbladeDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mStatFormula": 1,
+      "mDataValue": "SpellbladeMultiplier",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6662.png"
+ },
+ {
+  "id": 6664,
+  "name": "ホロウ レディアンス",
+  "nameEn": "Hollow Radiance",
+  "kind": "legendary",
+  "price": 650,
+  "total": 2800,
+  "from": [
+   6660,
+   3211
+  ],
+  "stats": {
+   "hp": 400.0,
+   "mr": 40.0,
+   "ah": 10.0,
+   "hpRegenPct": 1.0
+  },
+  "values": {
+   "MinionMod": 0.25,
+   "MonsterMod": 0.25,
+   "Range": 300.0,
+   "AuraDuration": 3.0,
+   "TicksPerSecond": 1.0,
+   "BaseDamagePerTickTOOLTIPONLY": 10.0,
+   "HPRatioPerTickTOOLTIPONLY": 1.75,
+   "Cooldown": 12.0,
+   "ProcAoE": 350.0,
+   "ProcDPSMultiplier": 2.0,
+   "ChampProcDPSMultiplier": 4.0,
+   "TakedownWindow": 3.0,
+   "ChampProcAoE": 500.0
+  },
+  "calcs": {
+   "DamagePerTick": {
+    "mFormulaParts": [
+     {
+      "mNumber": 15.0,
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 12,
+      "mStatFormula": 2,
+      "mCoefficient": 0.009999999776482582,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "DPS": {
+    "mMultiplier": {
+     "mDataValue": "TicksPerSecond",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "DamagePerTick",
+    "__type": "GameCalculationModified"
+   },
+   "{049cea52}": {
+    "mMultiplier": {
+     "mNumber": 1.0,
+     "__type": "NumberCalculationPart"
+    },
+    "mModifiedGameCalculation": "DPS",
+    "__type": "GameCalculationModified"
+   },
+   "ProcDamageTOOLTIPONLY": {
+    "mMultiplier": {
+     "mDataValue": "ProcDPSMultiplier",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "tooltipOnly": true,
+    "mModifiedGameCalculation": "DamagePerTick",
+    "__type": "GameCalculationModified"
+   },
+   "{f002950e}": {
+    "mMultiplier": {
+     "mDataValue": "ChampProcDPSMultiplier",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "DamagePerTick",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default",
+   "ImmolateItems"
+  ],
+  "icon": "data/icons/items/6664.png"
+ },
+ {
+  "id": 6665,
+  "name": "変幻自在のジャック＝ショー",
+  "nameEn": "Jak'Sho, The Protean",
+  "kind": "legendary",
+  "price": 650,
+  "total": 3200,
+  "from": [
+   1011,
+   1031,
+   1057
+  ],
+  "stats": {
+   "hp": 350.0,
+   "armor": 45.0,
+   "mr": 45.0
+  },
+  "values": {
+   "BonusResistPercentage": 0.3,
+   "MaxStacks": 5.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6665.png"
+ },
+ {
+  "id": 6670,
+  "name": "ヌーンクィヴァー",
+  "nameEn": "Noonquiver",
+  "kind": "component",
+  "price": 350,
+  "total": 1300,
+  "from": [
+   1036,
+   1018
+  ],
+  "stats": {
+   "ad": 15.0,
+   "crit": 0.2
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6670.png"
+ },
+ {
+  "id": 6672,
+  "name": "クラーケン スレイヤー",
+  "nameEn": "Kraken Slayer",
+  "kind": "legendary",
+  "price": 325,
+  "total": 3000,
+  "from": [
+   6690,
+   3051,
+   1043
+  ],
+  "stats": {
+   "ad": 45.0,
+   "as": 0.4,
+   "msPct": 0.04
+  },
+  "values": {
+   "AttackCount": 3.0,
+   "BuffDuration": 4.0,
+   "MaxAmpNumber": 1.75,
+   "RangedDamageMultiplier": 0.8
+  },
+  "calcs": {
+   "DamageAmount": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 150.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 9,
+        "mBonusPerLevelAtAndAfter": 5.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "RangedDamageMultiplier",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "MaximumDamage": {
+    "mMultiplier": {
+     "mDataValue": "MaxAmpNumber",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "mModifiedGameCalculation": "DamageAmount",
+    "__type": "GameCalculationModified"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6672.png"
+ },
+ {
+  "id": 6673,
+  "name": "イモータル シールドボウ",
+  "nameEn": "Immortal Shieldbow",
+  "kind": "legendary",
+  "price": 825,
+  "total": 3000,
+  "from": [
+   1037,
+   6670
+  ],
+  "stats": {
+   "ad": 55.0,
+   "crit": 0.25
+  },
+  "values": {
+   "ShieldDuration": 3.0,
+   "Cooldown": 90.0,
+   "BuffDuration": 8.0,
+   "HealthThreshold": 0.3
+  },
+  "calcs": {
+   "ShieldAmount": {
+    "mFormulaParts": [
+     {
+      "mLevel1Value": 400.0,
+      "mBreakpoints": [
+       {
+        "mLevel": 9,
+        "mBonusPerLevelAtAndAfter": 30.0,
+        "__type": "Breakpoint"
+       }
+      ],
+      "__type": "ByCharLevelBreakpointsCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.800000011920929,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default",
+   "LifelineItems"
+  ],
+  "icon": "data/icons/items/6673.png"
+ },
+ {
+  "id": 6675,
+  "name": "ナヴォリ フリッカーブレード",
+  "nameEn": "Navori Flickerblade",
+  "kind": "legendary",
+  "price": 950,
+  "total": 2650,
+  "from": [
+   1042,
+   3086,
+   1042
+  ],
+  "stats": {
+   "as": 0.4,
+   "crit": 0.25,
+   "msPct": 0.04
+  },
+  "values": {
+   "CDRAmount": 0.15
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6675.png"
+ },
+ {
+  "id": 6676,
+  "name": "コレクター",
+  "nameEn": "The Collector",
+  "kind": "legendary",
+  "price": 525,
+  "total": 3000,
+  "from": [
+   1037,
+   3134,
+   1018
+  ],
+  "stats": {
+   "ad": 50.0,
+   "lethality": 10.0,
+   "crit": 0.25
+  },
+  "values": {
+   "LethalityAmount": 10.0,
+   "ExecuteThreshold": 0.05,
+   "GoldAmount": 25.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6676.png"
+ },
+ {
+  "id": 6690,
+  "name": "レクトリクス",
+  "nameEn": "Rectrix",
+  "kind": "component",
+  "price": 425,
+  "total": 775,
+  "from": [
+   1036
+  ],
+  "stats": {
+   "ad": 15.0,
+   "msPct": 0.04
+  },
+  "values": {},
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6690.png"
+ },
+ {
+  "id": 6692,
+  "name": "赤月の刃",
+  "nameEn": "Eclipse",
+  "kind": "legendary",
+  "price": 625,
+  "total": 2900,
+  "from": [
+   3133,
+   1037,
+   1036
+  ],
+  "stats": {
+   "ad": 60.0,
+   "ah": 15.0
+  },
+  "values": {
+   "WindowDuration": 2.0,
+   "MeleePercMaxHP": 0.08,
+   "RangedPercMaxHPMult": 0.625,
+   "Cooldown": 6.0,
+   "ShieldDuration": 2.0,
+   "MeleeBaseShield": 150.0,
+   "MeleeBonusADShieldRatio": 0.4,
+   "RangedShieldMult": 0.5
+  },
+  "calcs": {
+   "{d02ea590}": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "MeleeBaseShield",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 2,
+      "mStatFormula": 2,
+      "mDataValue": "{e367e801}",
+      "__type": "StatByNamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "{51df2a01}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "MaxHealthDamageCalc": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "{b1f09313}",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "mRangedMultiplier": {
+     "mDataValue": "{4b5548be}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6692.png"
+ },
+ {
+  "id": 6694,
+  "name": "セリルダの怨恨",
+  "nameEn": "Serylda's Grudge",
+  "kind": "legendary",
+  "price": 500,
+  "total": 3000,
+  "from": [
+   3133,
+   3035
+  ],
+  "stats": {
+   "ad": 45.0,
+   "armorPenPct": 0.35,
+   "ah": 15.0
+  },
+  "values": {
+   "SlowAmount": 0.3,
+   "SlowDuration": 1.0,
+   "LethalityAmount": 15.0,
+   "SlowThreshold": 0.5
+  },
+  "calcs": {
+   "PenCalc": {
+    "mFormulaParts": [
+     {
+      "__type": "NumberCalculationPart"
+     },
+     {
+      "mStat": 29,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "mDisplayAsPercent": true,
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default",
+   "LastWhisper"
+  ],
+  "icon": "data/icons/items/6694.png"
+ },
+ {
+  "id": 6695,
+  "name": "毒蛇の牙",
+  "nameEn": "Serpent's Fang",
+  "kind": "legendary",
+  "price": 625,
+  "total": 2500,
+  "from": [
+   3134,
+   1037
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 15.0
+  },
+  "values": {
+   "LethalityAmount": 15.0,
+   "ShieldShred": 50.0,
+   "ShieldWounds": 50.0,
+   "DebuffDuration": 3.0,
+   "ShieldWoundsRange": 35.0,
+   "ShieldShredRange": 35.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6695.png"
+ },
+ {
+  "id": 6696,
+  "name": "アクシオム アーク",
+  "nameEn": "Axiom Arc",
+  "kind": "legendary",
+  "price": 363,
+  "total": 2750,
+  "from": [
+   2020,
+   3133
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 18.0,
+   "ah": 20.0
+  },
+  "values": {
+   "UltimateRefundBase": 10.0,
+   "LethalityAmount": 18.0,
+   "ResetWindow": 3.0
+  },
+  "calcs": {
+   "UltimateRefund": {
+    "mFormulaParts": [
+     {
+      "mDataValue": "UltimateRefundBase",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     {
+      "mStat": 29,
+      "mCoefficient": 0.25,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6696.png"
+ },
+ {
+  "id": 6697,
+  "name": "ヒュブリス",
+  "nameEn": "Hubris",
+  "kind": "legendary",
+  "price": 750,
+  "total": 2800,
+  "from": [
+   3134,
+   3133
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 18.0,
+   "ah": 10.0
+  },
+  "values": {
+   "LethalityAmount": 18.0,
+   "MSDuration": 3.0,
+   "MinHealthThreshold": 0.3,
+   "SpellMaxAmp": 0.0,
+   "TakedownWindow": 3.0,
+   "SpeedAmount": 0.3,
+   "BonusLethality": 15.0,
+   "BuffDuration": 90.0,
+   "BaseADBonusMelee": 15.0,
+   "BaseADRangedMult": 0.667,
+   "ADPerStatueMelee": 3.0,
+   "ADPerStatueRangedMult": 0.667
+  },
+  "calcs": {
+   "{5974e68a}": {
+    "mFormulaParts": [
+     {
+      "mBuffName": "{10f4da91}",
+      "mCoefficient": 1.0,
+      "__type": "BuffCounterByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "BaseADBonus": {
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "{6c8d1758}",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "{4270a530}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   },
+   "{619bce2f}": {
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mDataValue": "{e7b48421}",
+      "__type": "NamedDataValueCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mDataValue": "{4325747e}",
+     "__type": "NamedDataValueCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6697.png"
+ },
+ {
+  "id": 6698,
+  "name": "プロフェイン ハイドラ",
+  "nameEn": "Profane Hydra",
+  "kind": "legendary",
+  "price": 313,
+  "total": 2850,
+  "from": [
+   3077,
+   2020
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 18.0,
+   "ah": 10.0
+  },
+  "values": {
+   "LethalityAmount": 18.0,
+   "Cooldown": 10.0,
+   "CleaveRadius": 350.0,
+   "ActiveRadius": 450.0,
+   "HealthThreshold": 0.5,
+   "MaxProcPerAuto": 10.0
+  },
+  "calcs": {
+   "SlashDamageBase": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.800000011920929,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "SlashDamageMax": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.800000011920929,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "ChampRange": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mDefaultGameCalculation": "{792cf56b}",
+    "mConditionalGameCalculation": "{06387172}",
+    "mConditionalCalculationRequirements": {
+     "__type": "IsRangedCastRequirement"
+    },
+    "__type": "GameCalculationConditional"
+   },
+   "{792cf56b}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 1.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "{06387172}": {
+    "mSimpleTooltipCalculationDisplay": 5,
+    "mExpandedTooltipCalculationDisplay": 5,
+    "mFormulaParts": [
+     {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "MeleeItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.4000000059604645,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "RangedItemCalcValue": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.20000000298023224,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "__type": "GameCalculation"
+   },
+   "CleaveDamage": {
+    "mFormulaParts": [
+     {
+      "mStat": 2,
+      "mCoefficient": 0.4000000059604645,
+      "__type": "StatByCoefficientCalculationPart"
+     }
+    ],
+    "mRangedMultiplier": {
+     "mNumber": 0.5,
+     "__type": "NumberCalculationPart"
+    },
+    "__type": "{e9a3c91d}"
+   }
+  },
+  "groups": [
+   "Default",
+   "CleaveItems"
+  ],
+  "icon": "data/icons/items/6698.png"
+ },
+ {
+  "id": 6699,
+  "name": "ボルテイク サイクロソード",
+  "nameEn": "Voltaic Cyclosword",
+  "kind": "legendary",
+  "price": 963,
+  "total": 3000,
+  "from": [
+   2020,
+   1036,
+   1036
+  ],
+  "stats": {
+   "ad": 55.0,
+   "lethality": 10.0,
+   "ah": 10.0
+  },
+  "values": {
+   "PercentCurrentHPMelee": 8.0,
+   "PercentCurrentHPRanged": 6.0,
+   "LethalityBonusModMelee": 15.0,
+   "LethalityBonusModRanged": 12.0,
+   "LethalityBonusDuration": 4.0,
+   "LethalityAmount": 10.0,
+   "NonChampCap": 200.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/6699.png"
+ },
+ {
+  "id": 8010,
+  "name": "ブラッドレターの呪い",
+  "nameEn": "Bloodletter's Curse",
+  "kind": "legendary",
+  "price": 750,
+  "total": 2900,
+  "from": [
+   3147,
+   3108
+  ],
+  "stats": {
+   "ap": 65.0,
+   "hp": 400.0,
+   "ah": 15.0
+  },
+  "values": {
+   "ShredPerStack": 0.075,
+   "DebuffDuration": 6.0,
+   "InternalCD": 0.3,
+   "MaxStacks": 4.0
+  },
+  "calcs": {},
+  "groups": [
+   "Default",
+   "VoidPen"
+  ],
+  "icon": "data/icons/items/8010.png"
+ },
+ {
+  "id": 8020,
+  "name": "アビサル マスク",
+  "nameEn": "Abyssal Mask",
+  "kind": "legendary",
+  "price": 1000,
+  "total": 2650,
+  "from": [
+   3067,
+   1057
+  ],
+  "stats": {
+   "hp": 350.0,
+   "mr": 45.0,
+   "ah": 15.0
+  },
+  "values": {
+   "Radius": 700.0,
+   "DamageAmp": 0.12
+  },
+  "calcs": {},
+  "groups": [
+   "Default"
+  ],
+  "icon": "data/icons/items/8020.png"
+ }
+]

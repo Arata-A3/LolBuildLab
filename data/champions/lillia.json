@@ -1,0 +1,1142 @@
+{
+ "alias": "lillia",
+ "id": 876,
+ "name": "リリア",
+ "title": "はにかみ屋の花",
+ "roles": [
+  "fighter",
+  "mage"
+ ],
+ "icon": "data/icons/champions/lillia.png",
+ "ranged": true,
+ "stats": {
+  "hp": 605.0,
+  "hpLv": 105.0,
+  "ad": 61.0,
+  "adLv": 3.0999999046325684,
+  "armor": 24.0,
+  "armorLv": 4.5,
+  "mr": 32.0,
+  "mrLv": 1.5499999523162842,
+  "as": 0.625,
+  "asRatio": 0.625,
+  "asLv": 0.02700000047683716,
+  "range": 325.0,
+  "ms": 330.0,
+  "critMult": 2.0
+ },
+ "abilities": {
+  "Q": {
+   "spell": "LilliaQ",
+   "name": "花開く風",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;花開く風</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText><spellPassive>自動効果:</spellPassive> スキルが命中すると@PranceDuration@秒間<speed>移動速度が@PranceSpeed@</speed>増加する。この効果は最大@PranceMaxStacks@回までスタックする。<br><br><spellActive>発動効果:</spellActive> 香炉を振り回して、<magicDamage>@TotalDamage@の魔法ダメージ</magicDamage>を与え、外縁部では追加で<trueDamage>@BonusTrueDamage@の確定ダメージ</trueDamage>を与える。@SpellModifierDescriptionAppend@</mainText><postScriptTitle></postScriptTitle><postScriptLeft>クールダウン<br>移動速度<br>魔法ダメージ<br>確定ダメージ</postScriptLeft><postScriptRight>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]<br>[ @PranceBonusPerStack1Prefix@@PranceBonusPerStack1*100.000000@%@PranceBonusPerStack1Postfix@ / @PranceBonusPerStack2Prefix@@PranceBonusPerStack2*100.000000@%@PranceBonusPerStack2Postfix@ / @PranceBonusPerStack3Prefix@@PranceBonusPerStack3*100.000000@%@PranceBonusPerStack3Postfix@ / @PranceBonusPerStack4Prefix@@PranceBonusPerStack4*100.000000@%@PranceBonusPerStack4Postfix@ / @PranceBonusPerStack5Prefix@@PranceBonusPerStack5*100.000000@%@PranceBonusPerStack5Postfix@ ]<br>[ @FlatDamageBase1Prefix@@FlatDamageBase1@@FlatDamageBase1Postfix@ / @FlatDamageBase2Prefix@@FlatDamageBase2@@FlatDamageBase2Postfix@ / @FlatDamageBase3Prefix@@FlatDamageBase3@@FlatDamageBase3Postfix@ / @FlatDamageBase4Prefix@@FlatDamageBase4@@FlatDamageBase4Postfix@ / @FlatDamageBase5Prefix@@FlatDamageBase5@@FlatDamageBase5Postfix@ ]<br>[ @FlatDamageTrue1Prefix@@FlatDamageTrue1@@FlatDamageTrue1Postfix@ / @FlatDamageTrue2Prefix@@FlatDamageTrue2@@FlatDamageTrue2Postfix@ / @FlatDamageTrue3Prefix@@FlatDamageTrue3@@FlatDamageTrue3Postfix@ / @FlatDamageTrue4Prefix@@FlatDamageTrue4@@FlatDamageTrue4Postfix@ / @FlatDamageTrue5Prefix@@FlatDamageTrue5@@FlatDamageTrue5Postfix@ ]</postScriptRight>"
+  },
+  "W": {
+   "spell": "LilliaW",
+   "name": "ひゃっ、あぶない！",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;ひゃっ、あぶない！</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText>杖を振り上げてから強烈な一撃を放ち<magicDamage>@FlatDamage@の魔法ダメージ</magicDamage>を与える。中央にいた敵には代わりに<magicDamage>@FlatDamageSweetSpot@のダメージ</magicDamage>を与える。@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules>このスキルで地形を越えることはできない。</rules><br><rules>ミニオンに対してはダメージが50%低下する。</rules></postScriptTitle><postScriptLeft>ダメージ<br>クールダウン</postScriptLeft><postScriptRight>[ @FlatDamageBase1Prefix@@FlatDamageBase1@@FlatDamageBase1Postfix@ / @FlatDamageBase2Prefix@@FlatDamageBase2@@FlatDamageBase2Postfix@ / @FlatDamageBase3Prefix@@FlatDamageBase3@@FlatDamageBase3Postfix@ / @FlatDamageBase4Prefix@@FlatDamageBase4@@FlatDamageBase4Postfix@ / @FlatDamageBase5Prefix@@FlatDamageBase5@@FlatDamageBase5Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]</postScriptRight>"
+  },
+  "E": {
+   "spell": "LilliaE",
+   "name": "コロコロの種",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;コロコロの種</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText>「コロコロの種」を投げる。この種は落下時に当たった敵に<magicDamage>@ImpactDamageTotal@の魔法ダメージ</magicDamage>を与えて可視化し、@SlowDuration@秒間@SlowAmount*100@%の<status>スロウ効果</status>を与える。敵に当たらなかった場合は、敵か地形に当たるまで転がり続ける。@SpellModifierDescriptionAppend@</mainText><postScriptTitle></postScriptTitle><postScriptLeft>ダメージ<br>クールダウン</postScriptLeft><postScriptRight>[ @ImpactDamage1Prefix@@ImpactDamage1@@ImpactDamage1Postfix@ / @ImpactDamage2Prefix@@ImpactDamage2@@ImpactDamage2Postfix@ / @ImpactDamage3Prefix@@ImpactDamage3@@ImpactDamage3Postfix@ / @ImpactDamage4Prefix@@ImpactDamage4@@ImpactDamage4Postfix@ / @ImpactDamage5Prefix@@ImpactDamage5@@ImpactDamage5Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]</postScriptRight>"
+  },
+  "R": {
+   "spell": "LilliaR",
+   "name": "夢見の子守唄",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;夢見の子守唄</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText><keywordMajor>「夢のかけら」</keywordMajor>を受けている敵のチャンピオンすべてに、@DrowsyDuration@秒間<status>眠気</status>を付与する。その後、対象は<activeRank>@SleepDuration@秒間</activeRank><status>眠り</status>に落ちる。<br><br>対象はダメージを受けて目覚めた際に、追加で<magicDamage>@TotalDamage@の魔法ダメージ</magicDamage>を受ける。@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules>眠気を受けたユニットは効果時間中は移動速度が低下して、最終的に眠りに落ちる。<br>眠り状態のユニットは敵から非継続ダメージを受けるまで移動および行動ができない。</rules></postScriptTitle><postScriptLeft>クールダウン<br>目覚めダメージ<br>効果時間</postScriptLeft><postScriptRight>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ ]<br>[ @BreakDamageBase1Prefix@@BreakDamageBase1@@BreakDamageBase1Postfix@ / @BreakDamageBase2Prefix@@BreakDamageBase2@@BreakDamageBase2Postfix@ / @BreakDamageBase3Prefix@@BreakDamageBase3@@BreakDamageBase3Postfix@ ]<br>[ @SleepDuration1Prefix@@SleepDuration1@@SleepDuration1Postfix@ / @SleepDuration2Prefix@@SleepDuration2@@SleepDuration2Postfix@ / @SleepDuration3Prefix@@SleepDuration3@@SleepDuration3Postfix@ ]</postScriptRight>"
+  },
+  "P": {
+   "spell": "LilliaP",
+   "name": "夢を集める大枝",
+   "tooltip": "<titleLeft>夢を集める大枝</titleLeft><titleRight></titleRight><mainText>{{Spell_LilliaP_Tooltip}}<br><br><rules>ジャングルモンスターには効果時間中に最大@MonsterDamageCap@のダメージを与える。</rules><br><rules>2体目以降の対象から受ける「夢のかけら」の体力回復量は@MultiHealMod*100@%になる。</rules><br><rules>このスキルは同時に1体のジャングルモンスターからしか回復しない。</rules></mainText><postScriptTitle></postScriptTitle>"
+  }
+ },
+ "spells": {
+  "LilliaRExpungeMissileTwo": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaR": {
+   "cooldown": [
+    150.0,
+    150.0,
+    130.0,
+    110.0,
+    110.0,
+    110.0,
+    110.0
+   ],
+   "values": {
+    "DrowsyDuration": [
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5
+    ],
+    "SleepDuration": [
+     2.25,
+     2.5,
+     2.75,
+     3.0,
+     3.25,
+     3.5,
+     3.75
+    ],
+    "ImpactDamage": [
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0
+    ],
+    "BreakDamageBase": [
+     50.0,
+     100.0,
+     150.0,
+     200.0,
+     250.0,
+     300.0,
+     350.0
+    ],
+    "InitialSlow": [
+     -0.1,
+     -0.1,
+     -0.1,
+     -0.1,
+     -0.1,
+     -0.1,
+     -0.1
+    ],
+    "SlowIncrement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "calcs": {
+    "TotalDamage": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "BreakDamageBase",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.4000000059604645,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LilliaRSleep": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaRExpungeMissile": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaERollingMissile": {
+   "cooldown": [
+    14.0,
+    14.0,
+    13.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaE": {
+   "cooldown": [
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0,
+    12.0
+   ],
+   "values": {
+    "SlowAmount": [
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ],
+    "SlowDuration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "BounceRange": [
+     25000.0,
+     25000.0,
+     25000.0,
+     25000.0,
+     25000.0,
+     25000.0,
+     25000.0
+    ],
+    "ImpactDamage": [
+     35.0,
+     60.0,
+     85.0,
+     110.0,
+     135.0,
+     160.0,
+     185.0
+    ],
+    "ImpactRangeCheck": [
+     115.0,
+     115.0,
+     115.0,
+     115.0,
+     115.0,
+     115.0,
+     115.0
+    ],
+    "HitboxWidth": [
+     350.0,
+     350.0,
+     350.0,
+     350.0,
+     350.0,
+     350.0,
+     350.0
+    ],
+    "HitboxLength": [
+     200.0,
+     200.0,
+     200.0,
+     200.0,
+     200.0,
+     200.0,
+     200.0
+    ],
+    "AnimCutoffRange": [
+     350.0,
+     350.0,
+     350.0,
+     350.0,
+     350.0,
+     350.0,
+     350.0
+    ],
+    "APRatio": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "calcs": {
+    "ImpactDamageTotal": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "ImpactDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "APRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LilliaESpellPassive": {
+   "cooldown": [
+    24.0,
+    24.0,
+    22.0,
+    20.0,
+    18.0,
+    16.0,
+    14.0
+   ],
+   "values": {
+    "DodgeDuration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "MSDuration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "MSAmount": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7,
+     0.8
+    ]
+   },
+   "calcs": {}
+  },
+  "LilliaPDoT": {
+   "cooldown": [],
+   "values": {
+    "MonsterHealingMod": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "Duration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "DotDamageFlat": [
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0
+    ],
+    "MultipleHealMod": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "LowHealthMod": [
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5
+    ],
+    "LowHealthThreshold": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "DotDamagePercent": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "BaseHealPercentConversion": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "DotTicks": [
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0
+    ],
+    "AttackSpeedSlow": [
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3
+    ],
+    "MoveSpeedSlow": [
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3
+    ]
+   },
+   "calcs": {
+    "{77823978}": {
+     "mFormulaParts": [
+      {
+       "mStartValue": 0.05000000074505806,
+       "mEndValue": 0.10999999940395355,
+       "__type": "ByCharLevelInterpolationCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "mPrecision": 1,
+     "__type": "GameCalculation"
+    },
+    "HealPerSecond": {
+     "mFormulaParts": [
+      {
+       "mLevel1Value": 7.0,
+       "__type": "ByCharLevelBreakpointsCalculationPart"
+      },
+      {
+       "mCoefficient": 0.10000000149011612,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "{44c2f9d7}": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "DotDamageFlat",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.05000000074505806,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "{8abdf228}": {
+     "mMultiplier": {
+      "mDataValue": "LowHealthMod",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "mFormulaParts": [
+      {
+       "mLevel1Value": 10.0,
+       "__type": "ByCharLevelBreakpointsCalculationPart"
+      },
+      {
+       "mCoefficient": 0.10000000149011612,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "DotPercentTotal": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "DotDamagePercent",
+       "__type": "NamedDataValueCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    },
+    "MonsterDamageCap": {
+     "mFormulaParts": [
+      {
+       "mStartValue": 40.0,
+       "mEndValue": 100.0,
+       "__type": "ByCharLevelInterpolationCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "{18849f10}": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseHealPercentConversion",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.0024999999441206455,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LilliaP": {
+   "cooldown": [],
+   "values": {
+    "Duration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "DotDamagePercent": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "DotTicks": [
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0
+    ],
+    "MonsterHealingPercent": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "ChampionHealingPercent": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "LargeMonsterHealMod": [
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5
+    ],
+    "SmallMonsterHealMod": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "MultiHealMod": [
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15
+    ]
+   },
+   "calcs": {
+    "DotPercentTotal": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "DotDamagePercent",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.012500000186264515,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "mPrecision": -1,
+     "__type": "GameCalculation"
+    },
+    "MonsterDamageCap": {
+     "mExpandedTooltipCalculationDisplay": 5,
+     "mFormulaParts": [
+      {
+       "mStartValue": 70.0,
+       "mEndValue": 180.0,
+       "__type": "ByCharLevelInterpolationCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "{b5d0316f}": {
+     "mFormulaParts": [
+      {
+       "mNumber": 6.5,
+       "__type": "NumberCalculationPart"
+      },
+      {
+       "mCoefficient": 0.02500000037252903,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "{395ffd44}": {
+     "mMultiplier": {
+      "mDataValue": "SmallMonsterHealMod",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "mModifiedGameCalculation": "{b5d0316f}",
+     "__type": "GameCalculationModified"
+    },
+    "ChampionHeal": {
+     "mFormulaParts": [
+      {
+       "mStartValue": 1.0,
+       "mEndValue": 15.0,
+       "mScaleByStatProgressionMultiplier": true,
+       "__type": "ByCharLevelInterpolationCalculationPart"
+      },
+      {
+       "mCoefficient": 0.05000000074505806,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "ChampionHealTT": {
+     "mMultiplier": {
+      "mDataValue": "DotTicks",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "tooltipOnly": true,
+     "mModifiedGameCalculation": "ChampionHeal",
+     "__type": "GameCalculationModified"
+    },
+    "MonsterHealTT": {
+     "mMultiplier": {
+      "mDataValue": "DotTicks",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "tooltipOnly": true,
+     "mModifiedGameCalculation": "{b5d0316f}",
+     "__type": "GameCalculationModified"
+    },
+    "{7969ffc2}": {
+     "mMultiplier": {
+      "mPart1": {
+       "mDataValue": "DotTicks",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      "mPart2": {
+       "mDataValue": "SmallMonsterHealMod",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      "__type": "ProductOfSubPartsCalculationPart"
+     },
+     "tooltipOnly": true,
+     "mModifiedGameCalculation": "{b5d0316f}",
+     "__type": "GameCalculationModified"
+    },
+    "DotPercentTooltip": {
+     "mMultiplier": {
+      "mNumber": 0.009999999776482582,
+      "__type": "NumberCalculationPart"
+     },
+     "tooltipOnly": true,
+     "mModifiedGameCalculation": "DotPercentTotal",
+     "__type": "GameCalculationModified"
+    }
+   }
+  },
+  "LilliaCritAttack": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaQ": {
+   "cooldown": [
+    4.0,
+    6.0,
+    5.5,
+    5.0,
+    4.5,
+    4.0,
+    4.0
+   ],
+   "values": {
+    "CAST_VARS": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "MinimumRadius": [
+     225.0,
+     225.0,
+     225.0,
+     225.0,
+     225.0,
+     225.0,
+     225.0
+    ],
+    "MaximumRadius": [
+     485.0,
+     485.0,
+     485.0,
+     485.0,
+     485.0,
+     485.0,
+     485.0
+    ],
+    "FlatDamageBase": [
+     25.0,
+     35.0,
+     45.0,
+     55.0,
+     65.0,
+     75.0,
+     85.0
+    ],
+    "FlatDamageTrue": [
+     25.0,
+     35.0,
+     45.0,
+     55.0,
+     65.0,
+     75.0,
+     85.0
+    ],
+    "MinionDamageMod": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "PRANCE_VARS": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "PranceDuration": [
+     6.5,
+     6.5,
+     6.5,
+     6.5,
+     6.5,
+     6.5,
+     6.5
+    ],
+    "PranceMaxStacks": [
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ],
+    "PranceFalloffTime": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "PranceBonusPerStack": [
+     0.02,
+     0.03,
+     0.04,
+     0.05,
+     0.06,
+     0.07,
+     0.08
+    ],
+    "APRatio": [
+     0.35,
+     0.35,
+     0.35,
+     0.35,
+     0.35,
+     0.35,
+     0.35
+    ]
+   },
+   "calcs": {
+    "TotalDamage": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "FlatDamageBase",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "APRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "PranceSpeed": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "PranceBonusPerStack",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.0003000000142492354,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    },
+    "BonusTrueDamage": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "FlatDamageTrue",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "APRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LilliaQSpellPassive": {
+   "cooldown": [
+    24.0,
+    24.0,
+    22.0,
+    20.0,
+    18.0,
+    16.0,
+    14.0
+   ],
+   "values": {
+    "DodgeDuration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "MSDuration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "MSAmount": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7,
+     0.8
+    ]
+   },
+   "calcs": {}
+  },
+  "LilliaPranceStack": {
+   "cooldown": [
+    24.0,
+    24.0,
+    22.0,
+    20.0,
+    18.0,
+    16.0,
+    14.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaW": {
+   "cooldown": [
+    18.0,
+    14.0,
+    13.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0
+   ],
+   "values": {
+    "FlatDamageBase": [
+     60.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     180.0
+    ],
+    "MaximumDistance": [
+     700.0,
+     700.0,
+     700.0,
+     700.0,
+     700.0,
+     700.0,
+     700.0
+    ],
+    "MaxSpeed": [
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0
+    ],
+    "MinimumDistance": [
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0
+    ],
+    "LandingOffset": [
+     150.0,
+     150.0,
+     150.0,
+     150.0,
+     150.0,
+     150.0,
+     150.0
+    ],
+    "MaximumCastTime": [
+     0.75,
+     0.75,
+     0.75,
+     0.75,
+     0.75,
+     0.75,
+     0.75
+    ],
+    "MinimumCastTime": [
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6
+    ],
+    "MinimumRadius": [
+     250.0,
+     250.0,
+     250.0,
+     250.0,
+     250.0,
+     250.0,
+     250.0
+    ],
+    "SweetSpotRadius": [
+     65.0,
+     65.0,
+     65.0,
+     65.0,
+     65.0,
+     65.0,
+     65.0
+    ],
+    "SweetSpotBonus": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "AnimRangeCutoff": [
+     300.0,
+     300.0,
+     300.0,
+     300.0,
+     300.0,
+     300.0,
+     300.0
+    ],
+    "MinionDamageMod": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "calcs": {
+    "FlatDamage": {
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "FlatDamageBase",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.3499999940395355,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "FlatDamageSweetSpot": {
+     "mMultiplier": {
+      "mDataValue": "SweetSpotBonus",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "mSimpleTooltipCalculationDisplay": 6,
+     "mFormulaParts": [
+      {
+       "mDataValue": "FlatDamageBase",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.3499999940395355,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LilliaBasicAttack1": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaBasicAttack3": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LilliaBasicAttack2": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  }
+ }
+}

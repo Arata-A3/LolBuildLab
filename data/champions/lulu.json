@@ -1,0 +1,586 @@
+{
+ "alias": "lulu",
+ "id": 117,
+ "name": "ルル",
+ "title": "森の妖精使い",
+ "roles": [
+  "support",
+  "mage"
+ ],
+ "icon": "data/icons/champions/lulu.png",
+ "ranged": true,
+ "stats": {
+  "hp": 565.0,
+  "hpLv": 92.0,
+  "ad": 47.0,
+  "adLv": 2.5999999046325684,
+  "armor": 26.0,
+  "armorLv": 4.599999904632568,
+  "mr": 30.0,
+  "mrLv": 1.2999999523162842,
+  "as": 0.625,
+  "asRatio": 0.625,
+  "asLv": 0.0225,
+  "range": 550.0,
+  "ms": 330.0,
+  "critMult": 2.0
+ },
+ "abilities": {
+  "Q": {
+   "spell": "LuluQ",
+   "name": "ぴかぴかビーム",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;ぴかぴかビーム</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText>ルルとピックスがそれぞれ貫通するビームを放ち、<magicDamage>@TotalDamage@の魔法ダメージ</magicDamage>を与えて、@SlowAmount*-100@%の<status>スロウ効果</status>を付与する。この効果は@SlowDuration@秒かけて元に戻る。<br><br>複数のビームが敵に命中した場合、2本目以降のビームは<magicDamage>@BonusMissileDamage@の魔法ダメージ</magicDamage>を与える。@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules>ミニオンには<magicDamage>@MinionMod*100@%のダメージ</magicDamage>を与える。</rules></postScriptTitle><postScriptLeft>ダメージ<br>@AbilityResourceName@コスト</postScriptLeft><postScriptRight>[ @BaseDamage1Prefix@@BaseDamage1@@BaseDamage1Postfix@ / @BaseDamage2Prefix@@BaseDamage2@@BaseDamage2Postfix@ / @BaseDamage3Prefix@@BaseDamage3@@BaseDamage3Postfix@ / @BaseDamage4Prefix@@BaseDamage4@@BaseDamage4Postfix@ / @BaseDamage5Prefix@@BaseDamage5@@BaseDamage5Postfix@ ]<br>[ @Cost1Prefix@@Cost1@@Cost1Postfix@ / @Cost2Prefix@@Cost2@@Cost2Postfix@ / @Cost3Prefix@@Cost3@@Cost3Postfix@ / @Cost4Prefix@@Cost4@@Cost4Postfix@ / @Cost5Prefix@@Cost5@@Cost5Postfix@ ]</postScriptRight>"
+  },
+  "W": {
+   "spell": "LuluW",
+   "name": "イタズラ",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;イタズラ</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText>味方チャンピオンに使用すると、@MSDuration@秒間、<speed>移動速度を@TotalMS@</speed>、<attackSpeed>攻撃速度を@ASBonus*100@%</attackSpeed>増加させる。<br><br>敵チャンピオンに使用すると、@CCDuration@秒間、対象に<status>ポリモーフ効果</status>を付与する。@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules><status>ポリモーフ効果</status>を受けている対象は、<status>サイレンス効果</status>、<status>武装解除効果</status>、@SlowAmount*-1@の<status>スロウ効果</status>を受ける。</rules></postScriptTitle><postScriptLeft>増加移動速度および増加攻撃速度効果時間<br>攻撃速度<br>ポリモーフ効果時間</postScriptLeft><postScriptRight>[ @MSDuration1Prefix@@MSDuration1@@MSDuration1Postfix@ / @MSDuration2Prefix@@MSDuration2@@MSDuration2Postfix@ / @MSDuration3Prefix@@MSDuration3@@MSDuration3Postfix@ / @MSDuration4Prefix@@MSDuration4@@MSDuration4Postfix@ / @MSDuration5Prefix@@MSDuration5@@MSDuration5Postfix@ ]<br>[ @ASBonus1Prefix@@ASBonus1*100.000000@%@ASBonus1Postfix@ / @ASBonus2Prefix@@ASBonus2*100.000000@%@ASBonus2Postfix@ / @ASBonus3Prefix@@ASBonus3*100.000000@%@ASBonus3Postfix@ / @ASBonus4Prefix@@ASBonus4*100.000000@%@ASBonus4Postfix@ / @ASBonus5Prefix@@ASBonus5*100.000000@%@ASBonus5Postfix@ ]<br>[ @CCDuration1Prefix@@CCDuration1@@CCDuration1Postfix@ / @CCDuration2Prefix@@CCDuration2@@CCDuration2Postfix@ / @CCDuration3Prefix@@CCDuration3@@CCDuration3Postfix@ / @CCDuration4Prefix@@CCDuration4@@CCDuration4Postfix@ / @CCDuration5Prefix@@CCDuration5@@CCDuration5Postfix@ ]</postScriptRight>"
+  },
+  "E": {
+   "spell": "LuluE",
+   "name": "ピックス、おねがい！",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;ピックス、おねがい！</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText>味方に使用するとピックスが味方の元へ飛んでいき、@PixOnAllyDuration@秒間<spellName>「仲良し妖精ピックス」</spellName>を付与する。味方がチャンピオンの場合は、@ShieldDuration@秒間、<shield>耐久値@TotalShield@のシールド</shield>も付与する。<br><br>敵チャンピオンに使用するとピックスが邪魔をして、<magicDamage>@TotalDamage@の魔法ダメージ</magicDamage>を与えて、@PixOnEnemyDuration@秒間、対象の<keywordStealth>真の視界</keywordStealth>を得る。@SpellModifierDescriptionAppend@</mainText><postScriptTitle></postScriptTitle><postScriptLeft>シールド量<br>ダメージ<br>クールダウン<br>@AbilityResourceName@コスト</postScriptLeft><postScriptRight>[ @BaseShield1Prefix@@BaseShield1@@BaseShield1Postfix@ / @BaseShield2Prefix@@BaseShield2@@BaseShield2Postfix@ / @BaseShield3Prefix@@BaseShield3@@BaseShield3Postfix@ / @BaseShield4Prefix@@BaseShield4@@BaseShield4Postfix@ / @BaseShield5Prefix@@BaseShield5@@BaseShield5Postfix@ ]<br>[ @BaseDamage1Prefix@@BaseDamage1@@BaseDamage1Postfix@ / @BaseDamage2Prefix@@BaseDamage2@@BaseDamage2Postfix@ / @BaseDamage3Prefix@@BaseDamage3@@BaseDamage3Postfix@ / @BaseDamage4Prefix@@BaseDamage4@@BaseDamage4Postfix@ / @BaseDamage5Prefix@@BaseDamage5@@BaseDamage5Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]<br>[ @Cost1Prefix@@Cost1@@Cost1Postfix@ / @Cost2Prefix@@Cost2@@Cost2Postfix@ / @Cost3Prefix@@Cost3@@Cost3Postfix@ / @Cost4Prefix@@Cost4@@Cost4Postfix@ / @Cost5Prefix@@Cost5@@Cost5Postfix@ ]</postScriptRight>"
+  },
+  "R": {
+   "spell": "LuluR",
+   "name": "おおきくなぁれ！",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;おおきくなぁれ！</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>@Cost@@AbilityResourceName@</subtitleRight><mainText>味方1体を巨大化させ、周囲の敵を@KnockbackDuration@秒間<status>ノックアップ</status>させる。巨大化した味方は@BuffDuration@秒間、<healing>最大体力が@TotalBonusHealth@</healing> 増加し、周囲の敵に@SlowPercent@%の<status>スロウ効果</status> を付与する。@SpellModifierDescriptionAppend@</mainText><postScriptTitle></postScriptTitle><postScriptLeft>増加体力<br>スロウ効果<br>クールダウン</postScriptLeft><postScriptRight>[ @BonusHealth1Prefix@@BonusHealth1@@BonusHealth1Postfix@ / @BonusHealth2Prefix@@BonusHealth2@@BonusHealth2Postfix@ / @BonusHealth3Prefix@@BonusHealth3@@BonusHealth3Postfix@ ]<br>[ @SlowPercent1Prefix@@SlowPercent1@%@SlowPercent1Postfix@ / @SlowPercent2Prefix@@SlowPercent2@%@SlowPercent2Postfix@ / @SlowPercent3Prefix@@SlowPercent3@%@SlowPercent3Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ ]</postScriptRight>"
+  },
+  "P": {
+   "spell": "LuluPassive",
+   "name": "仲良し妖精ピックス",
+   "tooltip": "<titleLeft>仲良し妖精ピックス</titleLeft><titleRight></titleRight><mainText>妖精のピックスが戦闘に協力してくれる。ルルが通常攻撃を行うとピックスが対象に向けて3つのビームを放ち、最初に当たった敵に<magicDamage>@CombinedDamage@の魔法ダメージ</magicDamage>を与える。</mainText><postScriptTitle></postScriptTitle>"
+  }
+ },
+ "spells": {
+  "LuluQMissile": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluQMissileTwo": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluQ": {
+   "cooldown": [
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "values": {
+    "MinionMod": [
+     0.7,
+     0.7,
+     0.7,
+     0.7,
+     0.7,
+     0.7,
+     0.7
+    ],
+    "DoubleHitBonus": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "APRatio": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "BaseDamage": [
+     25.0,
+     60.0,
+     95.0,
+     130.0,
+     165.0,
+     200.0,
+     235.0
+    ],
+    "SlowAmount": [
+     -0.8,
+     -0.8,
+     -0.8,
+     -0.8,
+     -0.8,
+     -0.8,
+     -0.8
+    ],
+    "SlowDuration": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "SlowDecayTicks": [
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0
+    ]
+   },
+   "calcs": {
+    "TotalDamage": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "APRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "BonusMissileDamage": {
+     "mMultiplier": {
+      "mDataValue": "DoubleHitBonus",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "APRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LuluW": {
+   "cooldown": [
+    18.0,
+    18.0,
+    18.0,
+    18.0,
+    18.0,
+    18.0,
+    18.0
+   ],
+   "values": {
+    "BaseMS": [
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "CCDuration": [
+     1.0,
+     1.2,
+     1.4,
+     1.6,
+     1.8,
+     2.0,
+     2.2
+    ],
+    "SlowAmount": [
+     -60.0,
+     -60.0,
+     -60.0,
+     -60.0,
+     -60.0,
+     -60.0,
+     -60.0
+    ],
+    "MSDuration": [
+     2.75,
+     3.0,
+     3.25,
+     3.5,
+     3.75,
+     4.0,
+     4.25
+    ],
+    "AmountToMultiplyCoefficient2ByForPurposesOfCalculatingMovementSpeed": [
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.01,
+     0.01
+    ],
+    "ASBonus": [
+     0.2,
+     0.2,
+     0.225,
+     0.25,
+     0.275,
+     0.3,
+     0.3
+    ]
+   },
+   "calcs": {
+    "TotalMS": {
+     "tooltipOnly": true,
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseMS",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.0005000000237487257,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LuluWTwo": {
+   "cooldown": [
+    17.0,
+    16.0,
+    15.0,
+    14.0,
+    13.0,
+    12.0,
+    12.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluBasicAttack2": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluE": {
+   "cooldown": [
+    10.0,
+    10.0,
+    9.5,
+    9.0,
+    8.5,
+    8.0,
+    7.5
+   ],
+   "values": {
+    "BaseDamage": [
+     30.0,
+     70.0,
+     110.0,
+     150.0,
+     190.0,
+     230.0,
+     270.0
+    ],
+    "DamageAPRatio": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "BaseShield": [
+     30.0,
+     70.0,
+     110.0,
+     150.0,
+     190.0,
+     230.0,
+     270.0
+    ],
+    "ShieldAPRatio": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "ShieldDuration": [
+     2.5,
+     2.5,
+     2.5,
+     2.5,
+     2.5,
+     2.5,
+     2.5
+    ],
+    "PixOnAllyDuration": [
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0
+    ],
+    "PixOnEnemyDuration": [
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ]
+   },
+   "calcs": {
+    "TotalDamage": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "DamageAPRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "TotalShield": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseShield",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mDataValue": "ShieldAPRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LuluR": {
+   "cooldown": [
+    130.0,
+    120.0,
+    100.0,
+    80.0,
+    60.0,
+    40.0,
+    20.0
+   ],
+   "values": {
+    "BonusHealth": [
+     125.0,
+     275.0,
+     425.0,
+     575.0,
+     725.0,
+     875.0,
+     1025.0
+    ],
+    "SlowPercent": [
+     15.0,
+     30.0,
+     45.0,
+     60.0,
+     75.0,
+     90.0,
+     105.0
+    ],
+    "BuffDuration": [
+     7.0,
+     7.0,
+     7.0,
+     7.0,
+     7.0,
+     7.0,
+     7.0
+    ],
+    "AoERadius": [
+     400.0,
+     400.0,
+     400.0,
+     400.0,
+     400.0,
+     400.0,
+     400.0
+    ],
+    "KnockbackDuration": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "KnockbackDistance": [
+     275.0,
+     275.0,
+     275.0,
+     275.0,
+     275.0,
+     275.0,
+     275.0
+    ]
+   },
+   "calcs": {
+    "TotalBonusHealth": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BonusHealth",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 0.550000011920929,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "LuluPassive": {
+   "cooldown": [],
+   "values": {
+    "NumberOfBolts": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "APRatioPerHit": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ]
+   },
+   "calcs": {
+    "TotalDamage": {
+     "mFormulaParts": [
+      {
+       "mStartValue": 5.0,
+       "mEndValue": 39.0,
+       "__type": "ByCharLevelInterpolationCalculationPart"
+      },
+      {
+       "mDataValue": "APRatioPerHit",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "CombinedDamage": {
+     "mMultiplier": {
+      "mDataValue": "NumberOfBolts",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "mModifiedGameCalculation": "TotalDamage",
+     "__type": "GameCalculationModified"
+    }
+   }
+  },
+  "LuluPassiveMissile": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluPassiveMissileController": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluCritAttack": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "LuluBasicAttack": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  }
+ }
+}

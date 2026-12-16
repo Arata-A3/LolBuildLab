@@ -1,0 +1,21 @@
+{
+ "patch": "16.24",
+ "gameVersion": "16.24.8469498+branch.releases-16-24.content.release",
+ "champions": [
+  {
+   "alias": "belveth",
+   "name": "ベル＝ヴェス",
+   "icon": "data/icons/champions/belveth.png"
+  },
+  {
+   "alias": "lillia",
+   "name": "リリア",
+   "icon": "data/icons/champions/lillia.png"
+  },
+  {
+   "alias": "lulu",
+   "name": "ルル",
+   "icon": "data/icons/champions/lulu.png"
+  }
+ ]
+}

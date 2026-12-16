@@ -1,0 +1,1085 @@
+{
+ "alias": "belveth",
+ "id": 200,
+ "name": "ベル＝ヴェス",
+ "title": "ヴォイドの女帝",
+ "roles": [
+  "fighter"
+ ],
+ "icon": "data/icons/champions/belveth.png",
+ "ranged": false,
+ "stats": {
+  "hp": 580.0,
+  "hpLv": 105.0,
+  "ad": 55.0,
+  "adLv": 1.5,
+  "armor": 28.0,
+  "armorLv": 5.0,
+  "mr": 32.0,
+  "mrLv": 2.049999952316284,
+  "as": 0.6700000166893005,
+  "asRatio": 0.6700000166893005,
+  "asLv": 0.0,
+  "range": 150.0,
+  "ms": 340.0,
+  "critMult": 2.0
+ },
+ "abilities": {
+  "Q": {
+   "spell": "BelvethQ",
+   "name": "ヴォイドサージ",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;ヴォイドサージ</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>コスト無し</subtitleRight><mainText>ダッシュして接触した敵に<physicalDamage>@BaseDamage@の物理ダメージ</physicalDamage>を与える。<br><br>方向ごとに@f1@秒間のクールダウンが個別に存在する。このクールダウンは、<attackSpeed>攻撃速度</attackSpeed>に応じて短縮される。<br>@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules>最初に命中した敵に通常攻撃時効果を適用する。<br>このスキルの方向ごとのクールダウンは、<attackSpeed>攻撃速度1%</attackSpeed>につきスキルヘイスト@PerSideCDAttackSpeedMultiplier@と同等の効率で短縮される。<br>モンスターには追加で<physicalDamage>@MonsterMod@の物理ダメージ</physicalDamage>を与える。</rules></postScriptTitle><postScriptLeft>ダメージ<br>方向ごとのクールダウン<br>クールダウン</postScriptLeft><postScriptRight>[ @Damage1Prefix@@Damage1@@Damage1Postfix@ / @Damage2Prefix@@Damage2@@Damage2Postfix@ / @Damage3Prefix@@Damage3@@Damage3Postfix@ / @Damage4Prefix@@Damage4@@Damage4Postfix@ / @Damage5Prefix@@Damage5@@Damage5Postfix@ ]<br>[ @PerSideCooldown1Prefix@@PerSideCooldown1@@PerSideCooldown1Postfix@ / @PerSideCooldown2Prefix@@PerSideCooldown2@@PerSideCooldown2Postfix@ / @PerSideCooldown3Prefix@@PerSideCooldown3@@PerSideCooldown3Postfix@ / @PerSideCooldown4Prefix@@PerSideCooldown4@@PerSideCooldown4Postfix@ / @PerSideCooldown5Prefix@@PerSideCooldown5@@PerSideCooldown5Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]</postScriptRight>"
+  },
+  "W": {
+   "spell": "BelvethW",
+   "name": "天と地",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;天と地</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>コスト無し</subtitleRight><mainText>尻尾を叩きつけて<magicDamage>@Damage@の魔法ダメージ</magicDamage>を与える。また、敵を@Duration@秒間<status>ノックアップ</status>させて、@SlowDuration@秒間@SlowPercent*100@%の<status>スロウ効果</status>を付与する。チャンピオンに命中すると、その方向の<spellName>「ヴォイドサージ」</spellName>のクールダウンが解消される。@SpellModifierDescriptionAppend@</mainText><postScriptTitle></postScriptTitle><postScriptLeft>ダメージ<br>ノックアップ効果時間<br>クールダウン</postScriptLeft><postScriptRight>[ @BaseDamage1Prefix@@BaseDamage1@@BaseDamage1Postfix@ / @BaseDamage2Prefix@@BaseDamage2@@BaseDamage2Postfix@ / @BaseDamage3Prefix@@BaseDamage3@@BaseDamage3Postfix@ / @BaseDamage4Prefix@@BaseDamage4@@BaseDamage4Postfix@ / @BaseDamage5Prefix@@BaseDamage5@@BaseDamage5Postfix@ ]<br>[ @Duration1Prefix@@Duration1@@Duration1Postfix@ / @Duration2Prefix@@Duration2@@Duration2Postfix@ / @Duration3Prefix@@Duration3@@Duration3Postfix@ / @Duration4Prefix@@Duration4@@Duration4Postfix@ / @Duration5Prefix@@Duration5@@Duration5Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]</postScriptRight>"
+  },
+  "E": {
+   "spell": "BelvethE",
+   "name": "ロイヤルストーム",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;ロイヤルストーム</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>コスト無し</subtitleRight><mainText>詠唱して周囲を切り裂く。この際、@DRPercent*100@%のダメージ軽減効果と@TotalLifesteal@のライフスティールを獲得し、@TotalDuration@秒かけて@f2.0@回の通常攻撃を行う。攻撃回数は<attackSpeed>攻撃速度</attackSpeed>に応じて増加する。通常攻撃のたびに最も体力が低い敵を狙い、対象の減少体力に応じて<physicalDamage>@DamagePerStrike@</physicalDamage>から<physicalDamage>@MaxDamagePerStrikeTooltip@の物理ダメージ</physicalDamage>を与える。<br><br>別のスキルを使用するか<recast>再発動</recast>すると、このスキルが早めに終了する。<br>@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules>このスキルの通常攻撃はモンスターに対して@MonsterMod*100@%のダメージを与え、対象の減少体力に応じて@OnHitRatio*100@% - @OnHitRatio*200@%の効率で通常攻撃時効果を適用する。</rules><br></postScriptTitle><postScriptLeft>ダメージ<br>ダメージ軽減<br>ライフスティール<br>クールダウン</postScriptLeft><postScriptRight>[ @DamagePerHit1Prefix@@DamagePerHit1@@DamagePerHit1Postfix@ / @DamagePerHit2Prefix@@DamagePerHit2@@DamagePerHit2Postfix@ / @DamagePerHit3Prefix@@DamagePerHit3@@DamagePerHit3Postfix@ / @DamagePerHit4Prefix@@DamagePerHit4@@DamagePerHit4Postfix@ / @DamagePerHit5Prefix@@DamagePerHit5@@DamagePerHit5Postfix@ ]<br>[ @DRPercent1Prefix@@DRPercent1*100.000000@%@DRPercent1Postfix@ / @DRPercent2Prefix@@DRPercent2*100.000000@%@DRPercent2Postfix@ / @DRPercent3Prefix@@DRPercent3*100.000000@%@DRPercent3Postfix@ / @DRPercent4Prefix@@DRPercent4*100.000000@%@DRPercent4Postfix@ / @DRPercent5Prefix@@DRPercent5*100.000000@%@DRPercent5Postfix@ ]<br>[ @BonusLifeSteal1Prefix@@BonusLifeSteal1*100.000000@%@BonusLifeSteal1Postfix@ / @BonusLifeSteal2Prefix@@BonusLifeSteal2*100.000000@%@BonusLifeSteal2Postfix@ / @BonusLifeSteal3Prefix@@BonusLifeSteal3*100.000000@%@BonusLifeSteal3Postfix@ / @BonusLifeSteal4Prefix@@BonusLifeSteal4*100.000000@%@BonusLifeSteal4Postfix@ / @BonusLifeSteal5Prefix@@BonusLifeSteal5*100.000000@%@BonusLifeSteal5Postfix@ ]<br>[ @Cooldown1Prefix@@Cooldown1@@Cooldown1Postfix@ / @Cooldown2Prefix@@Cooldown2@@Cooldown2Postfix@ / @Cooldown3Prefix@@Cooldown3@@Cooldown3Postfix@ / @Cooldown4Prefix@@Cooldown4@@Cooldown4Postfix@ / @Cooldown5Prefix@@Cooldown5@@Cooldown5Postfix@ ]</postScriptRight>"
+  },
+  "R": {
+   "spell": "BelvethR",
+   "name": "終わりなき晩餐",
+   "tooltip": "<titleLeft>[@Hotkey@]&nbsp;終わりなき晩餐</titleLeft><titleRight>@Cooldown@秒 %i:cooldown%</titleRight><subtitleLeft>@SpellTags@</subtitleLeft><subtitleRight>コスト無し</subtitleRight><mainText><spellPassive>自動効果:</spellPassive> 通常攻撃が追加で<trueDamage>@FinalOnHitDamage@の確定ダメージ</trueDamage>を与える。これは無限にスタックする。チャンピオンかエピックモンスターからキルまたはアシストを獲得すると、その場に「ヴォイドコーラル」が残る。<br><br><spellActive>発動効果:</spellActive> ベル＝ヴェスがヴォイドコーラルを1つ吸収して<keywordMajor>「ラベンダー」を@PassiveStacksOnDevour@</keywordMajor>スタック獲得し、真の姿を解放する。ヴォイド出身のエピックモンスターからドロップした「ヴォイドコーラル」は、近くで倒されたミニオンを「ヴォイドレモラ」に変える。詠唱中、ベル＝ヴェスは周囲の敵に<status>スロウ効果</status>を与え、その後爆発して<trueDamage>@TotalExplosionDamage@ + 減少体力の@MissingHealthDamage*100@%の確定ダメージ</trueDamage>を与える。<br><br>真の姿になると、ベル＝ヴェスは<healing>最大体力を@MaxHealthOnDevour@</healing>、射程を@BonusAARange@、<attackSpeed>合計攻撃速度を@TotalASMod*100@%</attackSpeed>獲得し、<spellName>「ヴォイドサージ」</spellName>で壁を通り抜けられるようになる。<br><br><rules>真の姿は@SteroidDuration@秒間持続する。<keywordMajor>「ラベンダー」が@StackThresholdForUpgrade@</keywordMajor>のスタックで@SteroidDurationUpgrade@秒間まで増加する。<keywordMajor>「ラベンダー」が@StackThresholdForPermanent@</keywordMajor>スタックになると、倒されるまで真の姿が維持される。</rules><br><br><br>@SpellModifierDescriptionAppend@</mainText><postScriptTitle><rules>「ヴォイドレモラ」は<healing>@VoidlingHPScale*100@%の体力</healing>と<physicalDamage>@VoidlingADScale*100@%の攻撃力</physicalDamage>を持つレーンミニオンとして扱われる。<br>このスキルの<status>スロウ効果</status>は、「ヴォイドコーラル」を吸収している間に99%まで上昇する。<br>このスキルの自動効果は、エピックモンスターに対して最大で<trueDamage>@MaxMonsterOnHitTooltip@の確定ダメージ</trueDamage>を与える。<br>真の姿となっている状態で「ヴォイドコーラル」を吸収すると、この姿でいられる時間が更新され、<healing>体力が@BaseMaxHealth@</healing>回復する。</rules><br></postScriptTitle><postScriptLeft>通常攻撃時ダメージ<br>爆発ダメージ<br>増加体力<br>攻撃速度<br>射程<br>「ヴォイドレモラ」の体力</postScriptLeft><postScriptRight>[ @OnHitDamage1Prefix@@OnHitDamage1@@OnHitDamage1Postfix@ / @OnHitDamage2Prefix@@OnHitDamage2@@OnHitDamage2Postfix@ / @OnHitDamage3Prefix@@OnHitDamage3@@OnHitDamage3Postfix@ ]<br>[ @BaseDamage1Prefix@@BaseDamage1@@BaseDamage1Postfix@ / @BaseDamage2Prefix@@BaseDamage2@@BaseDamage2Postfix@ / @BaseDamage3Prefix@@BaseDamage3@@BaseDamage3Postfix@ ]<br>[ @BaseMaxHealth1Prefix@@BaseMaxHealth1@@BaseMaxHealth1Postfix@ / @BaseMaxHealth2Prefix@@BaseMaxHealth2@@BaseMaxHealth2Postfix@ / @BaseMaxHealth3Prefix@@BaseMaxHealth3@@BaseMaxHealth3Postfix@ ]<br>[ @TotalASMod1Prefix@@TotalASMod1*100.000000@%@TotalASMod1Postfix@ / @TotalASMod2Prefix@@TotalASMod2*100.000000@%@TotalASMod2Postfix@ / @TotalASMod3Prefix@@TotalASMod3*100.000000@%@TotalASMod3Postfix@ ]<br>[ @BonusAARange1Prefix@@BonusAARange1@@BonusAARange1Postfix@ / @BonusAARange2Prefix@@BonusAARange2@@BonusAARange2Postfix@ / @BonusAARange3Prefix@@BonusAARange3@@BonusAARange3Postfix@ ]<br>[ @VoidlingHPScale1Prefix@@VoidlingHPScale1*100.000000@%@VoidlingHPScale1Postfix@ / @VoidlingHPScale2Prefix@@VoidlingHPScale2*100.000000@%@VoidlingHPScale2Postfix@ / @VoidlingHPScale3Prefix@@VoidlingHPScale3*100.000000@%@VoidlingHPScale3Postfix@ ]</postScriptRight>"
+  },
+  "P": {
+   "spell": "BelvethPassive",
+   "name": "死のラベンダー",
+   "tooltip": "<titleLeft>死のラベンダー</titleLeft><titleRight></titleRight><mainText>{{Spell_BelvethPassive_Tooltip}}<br><rules><br>ベル＝ヴェスはチャンピオンレベルが上昇しても<attackSpeed>攻撃速度</attackSpeed>が増加せず、<attackSpeed>攻撃速度</attackSpeed>に上限が存在しない。<br>{{Reminder_Ghosted}}</rules></mainText><postScriptTitle></postScriptTitle>"
+  }
+ },
+ "spells": {
+  "BelvethQDummySpellCast": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethQ": {
+   "cooldown": [
+    4.0,
+    4.0,
+    3.25,
+    2.5,
+    1.75,
+    1.0,
+    1.0
+   ],
+   "values": {
+    "PerSideCooldown": [
+     16.0,
+     16.0,
+     15.0,
+     14.0,
+     13.0,
+     12.0,
+     11.0
+    ],
+    "PerSideCDAttackSpeedMultiplier": [
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2
+    ],
+    "BaseDashSpeed": [
+     850.0,
+     850.0,
+     850.0,
+     850.0,
+     850.0,
+     850.0,
+     850.0
+    ],
+    "DashDistance": [
+     400.0,
+     400.0,
+     400.0,
+     400.0,
+     400.0,
+     400.0,
+     400.0
+    ],
+    "MaxDistanceOverWalls": [
+     625.0,
+     625.0,
+     625.0,
+     625.0,
+     625.0,
+     625.0,
+     625.0
+    ],
+    "RiftDashSpeed": [
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0
+    ],
+    "CDReduction": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "AttackSpeed": [
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ],
+    "NumberOfAttacks": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "SpeedDuration": [
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ],
+    "AttackSpeedDuration": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "BaseHealthSteal": [
+     0.0,
+     0.01,
+     0.02,
+     0.03,
+     0.04,
+     0.05,
+     0.06
+    ],
+    "ADRatio": [
+     1.05,
+     1.05,
+     1.05,
+     1.05,
+     1.05,
+     1.05,
+     1.05
+    ],
+    "Damage": [
+     10.0,
+     12.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     22.0
+    ],
+    "MonsterMod": [
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0,
+     70.0
+    ],
+    "MinonMod": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "calcs": {
+    "BaseDamage": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "Damage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mStat": 2,
+       "mDataValue": "ADRatio",
+       "__type": "StatByNamedDataValueCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "{290ee56e}": {
+     "mFormulaParts": [
+      {
+       "mStat": 4,
+       "mCoefficient": 1.0,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "BelvethBasicAttack2": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethR": {
+   "cooldown": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "values": {
+    "PassiveStacksOnDevour": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "OnHitDamage": [
+     0.0,
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0,
+     12.0
+    ],
+    "CorpseDuration": [
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0
+    ],
+    "BaseDamage": [
+     100.0,
+     150.0,
+     200.0,
+     250.0,
+     300.0,
+     350.0,
+     400.0
+    ],
+    "MissingHealthDamage": [
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2
+    ],
+    "AoERange": [
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0,
+     500.0
+    ],
+    "MaxExecuteVsMonsters": [
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0,
+     1500.0
+    ],
+    "SteroidDuration": [
+     45.0,
+     45.0,
+     45.0,
+     45.0,
+     45.0,
+     45.0,
+     45.0
+    ],
+    "SteroidDurationUpgrade": [
+     90.0,
+     90.0,
+     90.0,
+     90.0,
+     90.0,
+     90.0,
+     90.0
+    ],
+    "StackThresholdForUpgrade": [
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0
+    ],
+    "StackThresholdForPermanent": [
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0,
+     80.0
+    ],
+    "VoidDuration": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "MinionRadius": [
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0
+    ],
+    "BonusAARange": [
+     -25.0,
+     25.0,
+     75.0,
+     125.0,
+     175.0,
+     225.0,
+     275.0
+    ],
+    "RPassiveStackDuration": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "OOCMS": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "BaseMaxHealth": [
+     -50.0,
+     100.0,
+     250.0,
+     400.0,
+     550.0,
+     700.0,
+     850.0
+    ],
+    "TotalASMod": [
+     -0.01,
+     0.06,
+     0.13,
+     0.2,
+     0.27,
+     0.34,
+     0.41
+    ],
+    "MaxEpicMonsterStacks": [
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0
+    ],
+    "VoidlingHPScale": [
+     -0.05,
+     0.2,
+     0.45,
+     0.7,
+     0.95,
+     1.2,
+     1.45
+    ],
+    "VoidlingADScale": [
+     1.1,
+     1.1,
+     1.1,
+     1.1,
+     1.1,
+     1.1,
+     1.1
+    ],
+    "MeleeVoidlingSkinScaleMod": [
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15
+    ],
+    "VoidlingMovementSpeedMod": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "SizeIncreasePercent": [
+     -0.03,
+     0.05,
+     0.13,
+     0.21,
+     0.29,
+     0.37,
+     0.45
+    ]
+   },
+   "calcs": {
+    "FinalOnHitDamage": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "OnHitDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mStat": 2,
+       "mStatFormula": 2,
+       "mCoefficient": 0.029999999329447746,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "MaxHealthOnDevour": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseMaxHealth",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mStat": 2,
+       "mStatFormula": 2,
+       "mCoefficient": 1.5,
+       "__type": "StatByCoefficientCalculationPart"
+      },
+      {
+       "mCoefficient": 1.5,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "TotalExplosionDamage": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mCoefficient": 1.5,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "MaxMonsterOnHitTooltip": {
+     "mMultiplier": {
+      "mDataValue": "MaxEpicMonsterStacks",
+      "__type": "NamedDataValueCalculationPart"
+     },
+     "tooltipOnly": true,
+     "mModifiedGameCalculation": "FinalOnHitDamage",
+     "__type": "GameCalculationModified"
+    }
+   }
+  },
+  "BelvethRSteroid": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethRInside": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethPassiveStacks": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethPassive": {
+   "cooldown": [],
+   "values": {
+    "MonsterStacks": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ChampionStacks": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "ARAMBonusStacks": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "TakedownDuration": [
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0
+    ],
+    "SheenDuration": [
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "BaronBuffDuration": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0
+    ],
+    "SheenNumberOfAttacks": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "AttackADRatio": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "OnHitRatio": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "BrawlBonusStacks": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "ASPerStackLevel1Value": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "ASPerStackInitialBonusPerLevel": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "ASPerStackLevel6BonusPerLevel": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "ASPerStackLevel11BonusPerLevel": [
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15
+    ],
+    "AdditionalBonusAtThisLevel": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "calcs": {
+    "AttackSpeedPerStack": {
+     "mFormulaParts": [
+      {
+       "{91d404a5}": "ASPerStackLevel1Value",
+       "{bbd778a2}": "ASPerStackInitialBonusPerLevel",
+       "{9823b29a}": [
+        {
+         "level": 6,
+         "{ae9b464d}": "AdditionalBonusAtThisLevel",
+         "{b0d8b2ac}": "ASPerStackLevel6BonusPerLevel",
+         "__type": "{0333530c}"
+        },
+        {
+         "level": 11,
+         "{ae9b464d}": "AdditionalBonusAtThisLevel",
+         "{b0d8b2ac}": "ASPerStackLevel11BonusPerLevel",
+         "__type": "{0333530c}"
+        }
+       ],
+       "__type": "{4ce08984}"
+      }
+     ],
+     "mPrecision": 2,
+     "__type": "GameCalculation"
+    },
+    "SheenSpeedPerStack": {
+     "mFormulaParts": [
+      {
+       "mStartValue": 0.20000000298023224,
+       "mEndValue": 0.20000000298023224,
+       "mScaleByStatProgressionMultiplier": true,
+       "__type": "ByCharLevelInterpolationCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    },
+    "TotalAttackSpeedFromStacks": {
+     "mMultiplier": {
+      "mBuffName": "{7f3c01cf}",
+      "mCoefficient": 1.0,
+      "__type": "BuffCounterByCoefficientCalculationPart"
+     },
+     "mSimpleTooltipCalculationDisplay": 5,
+     "mExpandedTooltipCalculationDisplay": 5,
+     "mModifiedGameCalculation": "AttackSpeedPerStack",
+     "__type": "GameCalculationModified"
+    }
+   }
+  },
+  "BelvethPassiveMissile4": {
+   "cooldown": [
+    0.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    8.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethPassiveSheen": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethPassiveMissile1": {
+   "cooldown": [
+    0.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    8.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethPassiveMissile2": {
+   "cooldown": [
+    0.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    8.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethPassiveMissile3": {
+   "cooldown": [
+    0.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    8.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethCritAttack": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethW": {
+   "cooldown": [
+    12.0,
+    12.0,
+    11.0,
+    10.0,
+    9.0,
+    8.0,
+    10.0
+   ],
+   "values": {
+    "Duration": [
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.9,
+     1.0,
+     1.1
+    ],
+    "BaseDamage": [
+     20.0,
+     80.0,
+     140.0,
+     200.0,
+     260.0,
+     320.0,
+     380.0
+    ],
+    "SlowPercent": [
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3
+    ],
+    "SlowDuration": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ]
+   },
+   "calcs": {
+    "Damage": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BaseDamage",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mStatFormula": 2,
+       "mCoefficient": 1.5,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    }
+   }
+  },
+  "BelvethE": {
+   "cooldown": [
+    24.0,
+    24.0,
+    21.0,
+    18.0,
+    15.0,
+    12.0,
+    12.0
+   ],
+   "values": {
+    "TotalDuration": [
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5,
+     1.5
+    ],
+    "AttackSpeedMult": [
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0,
+     8.0
+    ],
+    "DamagePerHit": [
+     8.0,
+     10.0,
+     12.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0
+    ],
+    "OnHitRatio": [
+     0.12,
+     0.12,
+     0.12,
+     0.12,
+     0.12,
+     0.12,
+     0.12
+    ],
+    "NumberOfStrikes": [
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0
+    ],
+    "MonsterMod": [
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0
+    ],
+    "MissingHealthMult": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "DRPercent": [
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7
+    ],
+    "BonusLifeSteal": [
+     0.15,
+     0.2,
+     0.25,
+     0.3,
+     0.35,
+     0.4,
+     0.45
+    ]
+   },
+   "calcs": {
+    "TotalStrikes": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "NumberOfStrikes",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mPart1": {
+        "mDataValue": "NumberOfStrikes",
+        "__type": "NamedDataValueCalculationPart"
+       },
+       "mPart2": {
+        "mStat": 4,
+        "mStatFormula": 2,
+        "mCoefficient": 0.4000000059604645,
+        "__type": "StatByCoefficientCalculationPart"
+       },
+       "__type": "ProductOfSubPartsCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "DamagePerStrike": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "DamagePerHit",
+       "__type": "NamedDataValueCalculationPart"
+      },
+      {
+       "mStat": 2,
+       "mCoefficient": 0.11999999731779099,
+       "__type": "StatByCoefficientCalculationPart"
+      }
+     ],
+     "__type": "GameCalculation"
+    },
+    "TotalLifesteal": {
+     "mFormulaParts": [
+      {
+       "mDataValue": "BonusLifesteal",
+       "__type": "NamedDataValueCalculationPart"
+      }
+     ],
+     "mDisplayAsPercent": true,
+     "__type": "GameCalculation"
+    },
+    "MaxDamagePerStrikeTooltip": {
+     "mMultiplier": {
+      "mNumber": 2.0,
+      "__type": "NumberCalculationPart"
+     },
+     "tooltipOnly": true,
+     "mModifiedGameCalculation": "DamagePerStrike",
+     "__type": "GameCalculationModified"
+    }
+   }
+  },
+  "BelvethCritAttack2": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "BelvethBasicAttack": {
+   "cooldown": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "values": {},
+   "calcs": {}
+  },
+  "{5839a392}": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "{9b50fc12}": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  },
+  "{d509cba7}": {
+   "cooldown": [],
+   "values": {},
+   "calcs": {}
+  }
+ }
+}
